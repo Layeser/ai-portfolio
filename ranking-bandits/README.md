@@ -7,6 +7,9 @@ user shown a weak list is a lost click.
 The project simulates realistic traffic, compares six policies on the same users, and serves the best one
 behind an API that learns from each click.
 
+New to bandits or reinforcement learning? [docs/bandits.md](docs/bandits.md) explains the problem, the cascade
+model and each policy from scratch, with the code.
+
 ## The cascade model
 
 Users scan the list top-down and click the **first** attractive item, then leave. That gives partial
