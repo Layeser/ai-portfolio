@@ -63,9 +63,10 @@ class HybridRetriever:
     def build(cls, index_dir: Path = settings.index_dir, with_models: bool = True) -> HybridRetriever:
         """Chunk the corpus, embed it into a persistent Chroma collection and save the chunks."""
         chunks = load_corpus()
-        if index_dir.exists():
-            shutil.rmtree(index_dir)
-        index_dir.mkdir(parents=True)
+        # Empty the folder rather than delete it: in Docker it is a mounted volume, which cannot be removed.
+        index_dir.mkdir(parents=True, exist_ok=True)
+        for child in index_dir.iterdir():
+            shutil.rmtree(child) if child.is_dir() else child.unlink()
         (index_dir / "chunks.jsonl").write_text(
             "\n".join(json.dumps(c.to_dict(), ensure_ascii=False) for c in chunks) + "\n", encoding="utf-8"
         )
