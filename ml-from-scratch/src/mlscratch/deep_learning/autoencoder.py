@@ -11,6 +11,7 @@ from __future__ import annotations
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+from tqdm import tqdm
 
 from mlscratch.utils.common import ensure_outputs, set_seed
 
@@ -70,17 +71,19 @@ def reconstruction_mse(model: nn.Module, X: torch.Tensor, batch_size: int = 1000
 
 
 def train_autoencoder(
-    X_train: torch.Tensor, latent_dim: int = 64, epochs: int = 10, batch_size: int = 128, lr: float = 1e-3, seed: int = 0
+    X_train: torch.Tensor, latent_dim: int = 64, epochs: int = 10, batch_size: int = 128, lr: float = 1e-3, seed: int = 0,
+    progress: bool = True,
 ) -> tuple[Autoencoder, list[float]]:
     set_seed(seed)
     model = Autoencoder(latent_dim).to(X_train.device)
     opt = torch.optim.Adam(model.parameters(), lr=lr)
     g = torch.Generator().manual_seed(seed)
     losses = []
-    for _ in range(epochs):
+    for ep in range(1, epochs + 1):
         model.train()
         total = 0.0
-        for idx in batches(len(X_train), batch_size, g, X_train.device):
+        for idx in tqdm(batches(len(X_train), batch_size, g, X_train.device), desc=f"epoch {ep}/{epochs}",
+                        leave=False, disable=not progress):
             x = X_train[idx]
             loss = F.mse_loss(model(x), x)
             opt.zero_grad()
@@ -88,6 +91,8 @@ def train_autoencoder(
             opt.step()
             total += loss.item() * len(x)
         losses.append(total / len(X_train))
+        if progress:
+            tqdm.write(f"epoch {ep:2d}/{epochs}  train mse={losses[-1]:.4f}")
     return model, losses
 
 
@@ -96,9 +101,7 @@ def main() -> None:
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     X_tr, _, X_te, _ = load_mnist(device=device)
-    model, losses = train_autoencoder(X_tr, latent_dim=64, epochs=10)
-    for ep, loss in enumerate(losses, 1):
-        print(f"epoch {ep:2d}  train mse={loss:.4f}")
+    model, _ = train_autoencoder(X_tr, latent_dim=64, epochs=10)
     print(f"test mse={reconstruction_mse(model, X_te):.4f}")
 
     model.eval()

@@ -12,6 +12,7 @@ from __future__ import annotations
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+from tqdm import tqdm
 
 from mlscratch.deep_learning.autoencoder import batches, load_mnist
 from mlscratch.utils.common import set_seed
@@ -66,7 +67,7 @@ def evaluate(model, loader, device) -> float:
 
 def train_lenet(
     X_tr, y_tr, X_te, y_te, epochs: int = 10, batch_size: int = 128, lr: float = 1e-3, seed: int = 0,
-    cosine: bool = True,
+    cosine: bool = True, progress: bool = True,
 ) -> tuple[LeNet, dict[str, list[float]]]:
     """Trains on normalised tensors; records train loss and test accuracy after every epoch.
 
@@ -79,10 +80,11 @@ def train_lenet(
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, T_max=epochs) if cosine else None
     g = torch.Generator().manual_seed(seed)
     history = {"loss": [], "test_acc": []}
-    for _ in range(epochs):
+    for ep in range(1, epochs + 1):
         model.train()
         total = 0.0
-        for idx in batches(len(X_tr), batch_size, g, X_tr.device):
+        for idx in tqdm(batches(len(X_tr), batch_size, g, X_tr.device), desc=f"epoch {ep}/{epochs}", leave=False,
+                        disable=not progress):
             loss = F.cross_entropy(model(X_tr[idx]), y_tr[idx])
             opt.zero_grad()
             loss.backward()
@@ -92,15 +94,15 @@ def train_lenet(
             sched.step()
         history["loss"].append(total / len(X_tr))
         history["test_acc"].append((predict(model, X_te) == y_te).float().mean().item())
+        if progress:
+            tqdm.write(f"epoch {ep:2d}/{epochs}  loss={history['loss'][-1]:.4f}  test_acc={history['test_acc'][-1]:.4f}")
     return model, history
 
 
 def main() -> None:
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     X_tr, y_tr, X_te, y_te = load_mnist(device=device)
-    _, history = train_lenet(normalize(X_tr), y_tr, normalize(X_te), y_te)
-    for ep, (loss, acc) in enumerate(zip(history["loss"], history["test_acc"], strict=True), 1):
-        print(f"epoch {ep:2d}  loss={loss:.4f}  test_acc={acc:.4f}")
+    train_lenet(normalize(X_tr), y_tr, normalize(X_te), y_te)
 
 
 if __name__ == "__main__":

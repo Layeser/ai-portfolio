@@ -10,6 +10,7 @@ from __future__ import annotations
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+from tqdm import tqdm
 
 from mlscratch.deep_learning.autoencoder import batches, load_mnist
 from mlscratch.utils.common import ensure_outputs, set_seed
@@ -80,17 +81,18 @@ def evaluate(model: VAE, X: torch.Tensor, batch_size: int = 1000) -> dict[str, f
 
 def train_vae(
     X_train: torch.Tensor, latent_dim: int = 16, beta: float = 1.0, epochs: int = 10, batch_size: int = 128,
-    lr: float = 1e-3, seed: int = 0,
+    lr: float = 1e-3, seed: int = 0, progress: bool = True,
 ) -> tuple[VAE, list[float]]:
     set_seed(seed)
     model = VAE(latent_dim).to(X_train.device)
     opt = torch.optim.Adam(model.parameters(), lr=lr)
     g = torch.Generator().manual_seed(seed)
     losses = []
-    for _ in range(epochs):
+    for ep in range(1, epochs + 1):
         model.train()
         total = 0.0
-        for idx in batches(len(X_train), batch_size, g, X_train.device):
+        for idx in tqdm(batches(len(X_train), batch_size, g, X_train.device), desc=f"epoch {ep}/{epochs}",
+                        leave=False, disable=not progress):
             x = X_train[idx]
             recon, mu, logvar = model(x)
             loss = vae_loss(recon, x, mu, logvar, beta) / len(x)
@@ -99,6 +101,8 @@ def train_vae(
             opt.step()
             total += loss.item() * len(x)
         losses.append(total / len(X_train))
+        if progress:
+            tqdm.write(f"epoch {ep:2d}/{epochs}  train loss per image={losses[-1]:.1f}")
     return model, losses
 
 
@@ -107,9 +111,7 @@ def main() -> None:
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     X_tr, _, X_te, _ = load_mnist(device=device)
-    model, losses = train_vae(X_tr, latent_dim=16, epochs=10)
-    for ep, loss in enumerate(losses, 1):
-        print(f"epoch {ep:2d}  train loss per image={loss:.1f}")
+    model, _ = train_vae(X_tr, latent_dim=16, epochs=10)
     m = evaluate(model, X_te)
     print(f"test: recon={m['recon']:.1f}  kl={m['kl']:.1f}  -ELBO={m['neg_elbo']:.1f} nats per image")
 

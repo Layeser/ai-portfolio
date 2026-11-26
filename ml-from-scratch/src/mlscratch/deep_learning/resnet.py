@@ -11,6 +11,7 @@ from __future__ import annotations
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+from tqdm import tqdm
 
 from mlscratch.deep_learning.autoencoder import batches
 from mlscratch.utils.common import set_seed
@@ -154,7 +155,8 @@ def train_resnet(
     for ep in range(1, epochs + 1):
         model.train()
         total = correct = 0.0
-        for idx in batches(len(X_tr), batch_size, g, device):
+        for idx in tqdm(batches(len(X_tr), batch_size, g, device), desc=f"epoch {ep}/{epochs}", leave=False,
+                        disable=not verbose):
             x, y = X_tr[idx], y_tr[idx]
             if use_augment:
                 x = augment(x, generator=g)
@@ -172,8 +174,8 @@ def train_resnet(
         history["train_acc"].append(correct / len(X_tr))
         history["test_acc"].append(accuracy(model, X_te, y_te))
         if verbose:
-            print(f"epoch {ep:2d}  loss={history['loss'][-1]:.3f}  train_acc={history['train_acc'][-1]:.3f}"
-                  f"  test_acc={history['test_acc'][-1]:.3f}", flush=True)
+            tqdm.write(f"epoch {ep:2d}/{epochs}  loss={history['loss'][-1]:.3f}  train_acc={history['train_acc'][-1]:.3f}"
+                  f"  test_acc={history['test_acc'][-1]:.3f}")
     return history
 
 
