@@ -111,7 +111,7 @@ def main() -> None:
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     X_tr, _, X_te, _ = load_mnist(device=device)
-    model, _ = train_vae(X_tr, latent_dim=16, epochs=10)
+    model, _ = train_vae(X_tr, latent_dim=16, epochs=50)
     m = evaluate(model, X_te)
     print(f"test: recon={m['recon']:.1f}  kl={m['kl']:.1f}  -ELBO={m['neg_elbo']:.1f} nats per image")
 

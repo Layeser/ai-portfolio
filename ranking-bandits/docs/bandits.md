@@ -28,8 +28,12 @@ action was right; it only sees the consequence of the action it took.
 
 ```mermaid
 flowchart LR
-    A["agent (policy)<br/>chooses 5 products"] -- "action: a ranked list" --> E["environment<br/>a visitor"]
-    E -- "reward: click or no click" --> A
+    A["agent (policy)<br/>chooses 5 products"] -->|"action: a ranked list"| E["environment<br/>a visitor"]
+    E -->|"reward: click"| C["Click"]
+    E -->|"reward: no click"| N["No click<br/>(five failures)"]
+    C --> A
+    N --> A
+    style N fill:#fff3cd,stroke:#b58105,stroke-width:2px
 ```
 
 A **multi-armed bandit** is the simplest RL problem. The name comes from slot machines ("one-armed bandits"): facing

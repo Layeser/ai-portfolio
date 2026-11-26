@@ -101,7 +101,7 @@ def main() -> None:
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     X_tr, _, X_te, _ = load_mnist(device=device)
-    model, _ = train_autoencoder(X_tr, latent_dim=64, epochs=10)
+    model, _ = train_autoencoder(X_tr, latent_dim=64, epochs=30)
     print(f"test mse={reconstruction_mse(model, X_te):.4f}")
 
     model.eval()
