@@ -1,5 +1,7 @@
 # Grounded HR/finance policy assistant: hybrid retrieval (BM25 + embeddings + cross-encoder), cited answers, refusal and prompt-injection guardrails, offline evaluation.
-# Install into the shared venv:  pip install -r requirements.txt
+
+# source .venv/bin/activate
+# pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
 
 pypdf>=4
 rank-bm25>=0.2.2
@@ -14,7 +16,10 @@ numpy>=1.26
 matplotlib>=3.8
 
 # ui
-gradio>=4.40
+# versions tested together (gradio 5.50 + huggingface-hub 1.x + transformers 5.x); without the bounds, pip may pick
+# an old gradio 5.1 with huggingface-hub 2.x, a combination never tested
+gradio>=5.50,<6
+huggingface-hub>=1.16,<2
 
 # dev
 pytest>=8
