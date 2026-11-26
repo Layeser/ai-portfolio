@@ -108,7 +108,9 @@ ys = torch.cat([ys, next_id], dim=1)
 ```
 
 This *greedy* decoding never revisits a choice: one early mistake and every following word is conditioned on it.
-Real systems use beam search, which keeps the k best partial sentences.
+Beam search keeps the k best partial sentences instead; it is available with `translate(sentence, beam_size=k)`
+(`Seq2SeqTransformer.beam_search`, with a length penalty), and `beam_size=1` gives back greedy decoding exactly.
+The [notebook](../notebooks/translate.ipynb) compares the two on held-out sentences.
 
 ## What it learned
 
@@ -156,7 +158,8 @@ entirely.
 
 - **A word-level vocabulary.** Any word outside the 150 French and 126 English words is `<unk>`. Real systems split
   text into subword units (byte-pair encoding), so a new word is a new combination of known pieces.
-- **Greedy decoding**, no beam search and no length penalty.
+- **A simple beam search.** It decodes one sentence at a time and its gain over greedy decoding is not measured on
+  this page; production decoders batch the beams and cache keys and values.
 - **No cache at inference.** `generate` re-runs the decoder over the whole prefix at every step; production decoders
   cache the keys and values of previous positions, so each step costs one position, not all of them.
 - **Attention is quadratic in length.** Every word attends to every other: fine for ten words, the main cost for long

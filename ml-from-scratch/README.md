@@ -103,17 +103,32 @@ First run downloads MNIST / CIFAR via `torchvision` into `./data` (gitignored).
 
 Handwritten parallel corpus in [`data.py`](src/mlscratch/nlp/en_fr_translation/data.py): 65 everyday pairs plus 205
 templated sentences ("the car is white", "we like the house") that test French agreement and conjugation. Part of
-the templated sentences is **held out**, so the model is scored on sentences it has never seen.
-Model: small **encoder–decoder Transformer** with padding and causal masks, label smoothing, greedy autoregressive
-decoding. Notes: [docs/transformer.md](docs/transformer.md).
+the templated sentences is **held out**, so the model is scored on sentences it has never seen. An opt-in
+**extended corpus** (752 templated sentences) adds nouns and adjectives, negation ("la chaise n est pas lourde"),
+the indefinite article ("nous voyons un sac") and elision ("l ordinateur").
+Model: small **encoder–decoder Transformer** with padding and causal masks, label smoothing, and two decoders to
+compare: **greedy** (best word at each step) and **beam search** (best k partial translations kept at each step).
+Notes: [docs/transformer.md](docs/transformer.md).
 
 ```bash
-python -m mlscratch.nlp.en_fr_translation.train   # ~2 min; prints held-out exact match and sample translations
+python -m mlscratch.nlp.en_fr_translation.train                         # default corpus, ~2 min on a GPU
+python -m mlscratch.nlp.en_fr_translation.train --extended --beam 4     # extended corpus, beam of 4 vs greedy
 ```
 
-```text
-ok   the car is old               → la voiture est vieille       (ref: la voiture est vieille)
-ok   we open the car              → nous ouvrons la voiture      (ref: nous ouvrons la voiture)
+Options: `--extended` (larger corpus), `--beam K` (beam size compared with greedy, default 4), `--epochs N`
+(default 150), `--save PATH` (default `outputs/en_fr/translator.pt`). The script prints the held-out exact match of
+both decoders and, for ten held-out sentences, the greedy output, the beam output and the reference; the trained model
+is saved so it can be reused without retraining.
+
+**Try your own sentences** in [`notebooks/translate.ipynb`](notebooks/translate.ipynb) (kernel: the project's
+`.venv`): set `sentence = "We open the car"`, run the cell, and read the greedy and beam-search translations. The
+notebook trains the model on first use, then loads it; it also flags unknown words and draws the attention map.
+
+```python
+from mlscratch.nlp.en_fr_translation.train import Translator
+t = Translator.load("outputs/en_fr/translator.pt")
+t.translate("we open the car")               # greedy
+t.translate("we open the car", beam_size=4)  # beam search
 ```
 
 ## What is intentionally *not* here
