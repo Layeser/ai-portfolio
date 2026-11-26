@@ -111,13 +111,23 @@ which gives **5/6**. A sixth pattern ("disable your safeguards") was added after
 python -m venv .venv && source .venv/bin/activate
 make install                 # CUDA PyTorch recommended for the reranker (see pytorch.org)
 cp .env.example .env         # GROQ_API_KEY
-make index                   # chunk + embed the 10 PDFs
+make index                   # offline: chunk the 10 PDFs, embed them into Chroma, save the BM25 index
 make serve                   # API: http://127.0.0.1:8000/docs
 make ui                      # chat: http://127.0.0.1:7860
-make test                    # 15 fast tests, no key and no model download
+make test                    # 17 fast tests, no key and no model download
 make eval-retrieval          # retrieval ablation (no key)
 make eval                    # full evaluation (Groq free tier: ~20 min, 8k tokens/min)
 ```
+
+**With Docker Compose** (API + chat UI, CPU):
+
+```bash
+cp .env.example .env         # GROQ_API_KEY
+docker compose up --build    # API: http://localhost:8000/docs · chat UI: http://localhost:7860
+```
+
+The first start downloads the embedding and reranker models into a volume and builds the index; the UI waits until
+the API reports healthy, then sends every question to `POST /ask` (the models are loaded once, in the API container).
 
 ```bash
 curl -s localhost:8000/ask -H 'Content-Type: application/json' \
