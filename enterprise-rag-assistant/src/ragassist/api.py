@@ -1,11 +1,13 @@
-"""REST API: POST /ask returns a cited answer (or an explicit refusal)."""
+"""REST API: POST /ask returns a cited answer (or an explicit refusal); POST /ask/stream streams it."""
 
 from __future__ import annotations
 
+import json
 from contextlib import asynccontextmanager
 from typing import Literal
 
 from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import StreamingResponse
 from pydantic import BaseModel, Field
 
 from ragassist.pipeline import RAGPipeline, build_pipeline
@@ -54,7 +56,10 @@ def ask(body: AskRequest, request: Request) -> AskResponse:
     pipeline: RAGPipeline | None = getattr(request.app.state, "pipeline", None)
     if pipeline is None:
         raise HTTPException(503, "index not loaded")
-    result = pipeline.ask(body.question, body.department)
+    return _response(pipeline.ask(body.question, body.department))
+
+
+def _response(result) -> AskResponse:
     return AskResponse(
         answer=result.answer,
         refused=result.refused,
@@ -63,3 +68,20 @@ def ask(body: AskRequest, request: Request) -> AskResponse:
                    for c in result.citations],
         timings_ms=result.timings_ms,
     )
+
+
+@app.post("/ask/stream")
+def ask_stream(body: AskRequest, request: Request) -> StreamingResponse:
+    """Same answer as /ask, streamed as NDJSON: {"type": "token", "text": ...} lines, then {"type": "final", ...}."""
+    pipeline: RAGPipeline | None = getattr(request.app.state, "pipeline", None)
+    if pipeline is None:
+        raise HTTPException(503, "index not loaded")
+
+    def events():
+        for kind, value in pipeline.ask_stream(body.question, body.department):
+            if kind == "token":
+                yield json.dumps({"type": "token", "text": value}, ensure_ascii=False) + "\n"
+            else:
+                yield json.dumps({"type": "final", **_response(value).model_dump()}, ensure_ascii=False) + "\n"
+
+    return StreamingResponse(events(), media_type="application/x-ndjson")

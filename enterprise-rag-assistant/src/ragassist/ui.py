@@ -21,12 +21,18 @@ EXAMPLES = [
 
 
 def _ask_api(url: str):
+    """Yield ("token", text) then ("final", dict) from the API's streaming endpoint."""
+    import json
+
     import httpx
 
-    def ask(question: str) -> dict:
-        r = httpx.post(f"{url.rstrip('/')}/ask", json={"question": question}, timeout=120)
-        r.raise_for_status()
-        return r.json()
+    def ask(question: str):
+        with httpx.stream("POST", f"{url.rstrip('/')}/ask/stream", json={"question": question}, timeout=120) as r:
+            r.raise_for_status()
+            for line in r.iter_lines():
+                if line:
+                    event = json.loads(line)
+                    yield ("token", event["text"]) if event["type"] == "token" else ("final", event)
 
     return ask
 
@@ -36,10 +42,15 @@ def _ask_local():
 
     pipeline = build_pipeline()
 
-    def ask(question: str) -> dict:
-        res = pipeline.ask(question)
-        return {"answer": res.answer, "refusal_reason": res.refusal_reason, "timings_ms": res.timings_ms,
-                "citations": [{"n": c.n, "doc": c.doc, "section": c.section, "page": c.page} for c in res.citations]}
+    def ask(question: str):
+        for kind, value in pipeline.ask_stream(question):
+            if kind == "token":
+                yield kind, value
+            else:
+                yield "final", {"answer": value.answer, "refusal_reason": value.refusal_reason,
+                                "timings_ms": value.timings_ms,
+                                "citations": [{"n": c.n, "doc": c.doc, "section": c.section, "page": c.page}
+                                              for c in value.citations]}
 
     return ask
 
@@ -60,10 +71,17 @@ def main() -> None:
     ask = _ask_api(api_url) if api_url else _ask_local()
 
     def respond(message: str, history: list):
+        """Show the answer as it is generated, then the checked version with its sources."""
+        text = ""
         try:
-            return format_answer(ask(message))
+            for kind, value in ask(message):
+                if kind == "token":
+                    text += value
+                    yield text
+                else:
+                    yield format_answer(value)
         except Exception as exc:  # API down or still loading: say so in the chat instead of crashing
-            return f"Le service ne répond pas pour le moment ({type(exc).__name__}). Réessayez dans un instant."
+            yield f"Le service ne répond pas pour le moment ({type(exc).__name__}). Réessayez dans un instant."
 
     gr.ChatInterface(
         respond,

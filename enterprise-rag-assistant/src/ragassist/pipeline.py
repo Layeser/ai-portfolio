@@ -65,16 +65,14 @@ class RAGPipeline:
         self.mode = mode
         self.min_rerank_score = min_rerank_score
 
-    def ask(self, question: str, department: str | None = None) -> Answer:
-        timings: dict[str, float] = {}
-        t0 = time.perf_counter()
-
+    def _prepare(self, question: str, department: str | None, timings: dict[str, float], t0: float):
+        """Guard -> retrieve -> context gate. Returns (early answer or None, hits, top score, retrieved ids)."""
         if self.guard is not None:
             verdict = self.guard.check(question)
             timings["guard"] = (time.perf_counter() - t0) * 1000
             if verdict.blocked:
-                return Answer(question, "Cette demande ne peut pas être traitée.", True, "injection",
-                              timings_ms=_round(timings))
+                return (Answer(question, "Cette demande ne peut pas être traitée.", True, "injection",
+                               timings_ms=_round(timings)), [], None, [])
 
         t1 = time.perf_counter()
         hits = self.retriever.search(question, k=settings.top_k, mode=self.mode, department=department)
@@ -84,15 +82,16 @@ class RAGPipeline:
 
         # Context gate: no LLM call when nothing relevant was found (cheaper, and no chance to hallucinate).
         if not hits or (top_score is not None and top_score < self.min_rerank_score):
-            return Answer(question, settings.refusal_message, True, "no_relevant_context", retrieved=retrieved,
-                          top_rerank_score=top_score, timings_ms=_round(timings))
+            return (Answer(question, settings.refusal_message, True, "no_relevant_context", retrieved=retrieved,
+                           top_rerank_score=top_score, timings_ms=_round(timings)), hits, top_score, retrieved)
+        return None, hits, top_score, retrieved
 
-        t2 = time.perf_counter()
-        user = f"SOURCES\n\n{format_sources(hits)}\n\nQUESTION\n{question}"
-        text = self.llm.complete(SYSTEM_PROMPT, user)
-        timings["generation"] = (time.perf_counter() - t2) * 1000
-        timings["total"] = (time.perf_counter() - t0) * 1000
+    @staticmethod
+    def _user_prompt(question: str, hits) -> str:
+        return f"SOURCES\n\n{format_sources(hits)}\n\nQUESTION\n{question}"
 
+    def _finish(self, question: str, text: str, hits, top_score, retrieved, timings) -> Answer:
+        """Checks run on the complete answer: model refusal, and citations that point to real sources."""
         if settings.refusal_message.rstrip(".") in text:
             return Answer(question, settings.refusal_message, True, "model_declined", retrieved=retrieved,
                           top_rerank_score=top_score, timings_ms=_round(timings))
@@ -105,6 +104,44 @@ class RAGPipeline:
         ]
         return Answer(question, text, False, citations=citations, retrieved=retrieved,
                       top_rerank_score=top_score, timings_ms=_round(timings))
+
+    def ask(self, question: str, department: str | None = None) -> Answer:
+        timings: dict[str, float] = {}
+        t0 = time.perf_counter()
+        early, hits, top_score, retrieved = self._prepare(question, department, timings, t0)
+        if early is not None:
+            return early
+        t2 = time.perf_counter()
+        text = self.llm.complete(SYSTEM_PROMPT, self._user_prompt(question, hits))
+        timings["generation"] = (time.perf_counter() - t2) * 1000
+        timings["total"] = (time.perf_counter() - t0) * 1000
+        return self._finish(question, text, hits, top_score, retrieved, timings)
+
+    def ask_stream(self, question: str, department: str | None = None):
+        """Yield ("token", text) while the answer is generated, then ("final", Answer) once it is checked.
+
+        The guard, retrieval and context gate run first, as in ask(); the final Answer carries the citations and
+        replaces the streamed text when the model declined.
+        """
+        timings: dict[str, float] = {}
+        t0 = time.perf_counter()
+        early, hits, top_score, retrieved = self._prepare(question, department, timings, t0)
+        if early is not None:
+            yield "final", early
+            return
+        t2 = time.perf_counter()
+        user = self._user_prompt(question, hits)
+        pieces = self.llm.stream(SYSTEM_PROMPT, user) if hasattr(self.llm, "stream") else \
+            iter([self.llm.complete(SYSTEM_PROMPT, user)])
+        text = ""
+        for piece in pieces:
+            if "first_token" not in timings:
+                timings["first_token"] = (time.perf_counter() - t0) * 1000
+            text += piece
+            yield "token", piece
+        timings["generation"] = (time.perf_counter() - t2) * 1000
+        timings["total"] = (time.perf_counter() - t0) * 1000
+        yield "final", self._finish(question, text.strip(), hits, top_score, retrieved, timings)
 
 
 def _round(timings: dict[str, float]) -> dict[str, float]:

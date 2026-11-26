@@ -114,7 +114,7 @@ cp .env.example .env         # GROQ_API_KEY
 make index                   # offline: chunk the 10 PDFs, embed them into Chroma, save the BM25 index
 make serve                   # API: http://127.0.0.1:8000/docs
 make ui                      # chat: http://127.0.0.1:7860
-make test                    # 17 fast tests, no key and no model download
+make test                    # 20 fast tests, no key and no model download
 make eval-retrieval          # retrieval ablation (no key)
 make eval                    # full evaluation (Groq free tier: ~20 min, 8k tokens/min)
 ```
