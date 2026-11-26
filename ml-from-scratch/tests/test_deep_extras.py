@@ -119,3 +119,26 @@ def test_vocabulary_reserves_the_special_tokens():
     stoi, itos = build_vocab(["a b"])
     assert stoi[PAD] == 0 and itos[0] == PAD
     assert encode("a zzz", stoi)[2] == stoi["<unk>"]
+
+
+def test_beam_search_matches_greedy_at_width_one_and_save_load_roundtrip(tmp_path):
+    from mlscratch.nlp.en_fr_translation.train import Translator
+
+    pairs = [("the cat is black", "le chat est noir"), ("the car is red", "la voiture est rouge"),
+             ("i see the dog", "je vois le chien"), ("we like the house", "nous aimons la maison")]
+    t = train(pairs, epochs=60, eval_every=60, device="cpu", verbose=False)
+    for en, fr in pairs:
+        assert t.translate(en, beam_size=1) == t.translate(en)
+        assert t.translate(en, beam_size=3) == fr  # a well-trained model: the beam finds the same answer
+    t.save(tmp_path / "t.pt")
+    loaded = Translator.load(tmp_path / "t.pt", device="cpu")
+    assert all(loaded.translate(en) == t.translate(en) for en, _ in pairs)
+    assert t.unknown_words("the zebra is black") == ["zebra"]
+
+
+def test_extended_corpus_adds_negation_indefinite_article_and_elision():
+    base, ext = template_pairs(), template_pairs(extended=True)
+    assert len(base) == 205 and set(base) < set(ext)
+    assert ("the computer is old", "l ordinateur est vieux") in ext
+    assert ("the chair is not heavy", "la chaise n est pas lourde") in ext
+    assert ("we see a bag", "nous voyons un sac") in ext

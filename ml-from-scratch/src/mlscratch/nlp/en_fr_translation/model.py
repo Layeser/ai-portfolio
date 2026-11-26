@@ -104,6 +104,47 @@ class Seq2SeqTransformer(nn.Module):
         return kept[0]
 
     @torch.no_grad()
+    def beam_search(self, src: torch.Tensor, bos_id: int, eos_id: int, beam_size: int = 4, max_len: int = 32,
+                    length_penalty: float = 0.6) -> list[int]:
+        """Keep the `beam_size` most probable partial translations at every step instead of only the best one.
+
+        Scores are sums of log-probabilities; finished translations are compared after dividing by
+        ((5 + length) / 6) ** length_penalty, so that short outputs are not favoured just for having fewer terms.
+        With beam_size=1 this is exactly greedy decoding.
+        """
+        self.eval()
+        device = src.device
+        src_pad = self._pad_mask(src)
+        memory = self.encoder(self.pos(self.src_emb(src) * math.sqrt(self.d_model)), src_key_padding_mask=src_pad)
+        beams: list[tuple[list[int], float]] = [([bos_id], 0.0)]
+        finished: list[tuple[list[int], float]] = []
+        for _ in range(max_len):
+            ys = torch.tensor([seq for seq, _ in beams], device=device)  # (k, T), all beams have the same length
+            k, T = ys.shape
+            causal = torch.triu(torch.ones(T, T, device=device, dtype=torch.bool), diagonal=1)
+            out = self.decoder(self.pos(self.tgt_emb(ys) * math.sqrt(self.d_model)), memory.expand(k, -1, -1),
+                               tgt_mask=causal, memory_key_padding_mask=src_pad.expand(k, -1))
+            logp = self.proj(out[:, -1]).log_softmax(-1)  # (k, V)
+            candidates = []
+            for (seq, score), row in zip(beams, logp, strict=True):
+                top = row.topk(beam_size)
+                candidates += [(seq + [i], score + lp) for lp, i in zip(top.values.tolist(), top.indices.tolist(),
+                                                                         strict=True)]
+            candidates.sort(key=lambda c: c[1], reverse=True)
+            beams = []
+            for seq, score in candidates:
+                (finished if seq[-1] == eos_id else beams).append((seq, score))
+                if len(beams) == beam_size:
+                    break
+            if not beams or len(finished) >= beam_size:
+                break
+
+        def normalised(c):
+            return c[1] / (((5 + len(c[0]) - 1) / 6) ** length_penalty)
+
+        return max(finished or beams, key=normalised)[0]
+
+    @torch.no_grad()
     def generate(
         self,
         src: torch.Tensor,

@@ -97,26 +97,50 @@ VERBS = {  # english base, english 3rd person, french conjugation per subject
 }
 OPENABLE = {"book", "car", "house", "door", "window"}
 
+# Opt-in extension (extended=True): more words, negation, the indefinite article and elision before a vowel.
+# The default corpus stays the one measured in docs/transformer.md.
+EXTRA_NOUNS = [
+    ("chair", "chaise", "f"), ("phone", "telephone", "m"), ("bag", "sac", "m"), ("bottle", "bouteille", "f"),
+    ("computer", "ordinateur", "m"), ("lamp", "lampe", "f"),
+]
+EXTRA_ADJECTIVES = [("clean", "propre", "propre"), ("heavy", "lourd", "lourde"), ("yellow", "jaune", "jaune")]
+EXTRA_OPENABLE = {"bag", "bottle", "computer"}
 
-def template_pairs() -> list[tuple[str, str]]:
-    """'the X is ADJ' (gender agreement) and 'SUBJ VERB the X' (conjugation, elision): 205 pairs."""
+
+def _the(fr_noun: str, gender: str) -> str:
+    """Definite article with elision: le chat, la porte, l ordinateur."""
+    return "l" if fr_noun[0] in "aeiouh" else ("le" if gender == "m" else "la")
+
+
+def template_pairs(extended: bool = False) -> list[tuple[str, str]]:
+    """'the X is ADJ' (gender agreement) and 'SUBJ VERB the X' (conjugation, elision): 205 pairs.
+
+    extended=True adds nouns and adjectives, 'the X is not ADJ' (negation) and 'SUBJ VERB a X' (un / une).
+    """
+    nouns = NOUNS + (EXTRA_NOUNS if extended else [])
+    adjectives = ADJECTIVES + (EXTRA_ADJECTIVES if extended else [])
+    openable = OPENABLE | (EXTRA_OPENABLE if extended else set())
     pairs = []
-    for en_n, fr_n, g in NOUNS:
-        art = "le" if g == "m" else "la"
-        for en_a, fr_m, fr_f in ADJECTIVES:
-            pairs.append((f"the {en_n} is {en_a}", f"{art} {fr_n} est {fr_m if g == 'm' else fr_f}"))
+    for en_n, fr_n, g in nouns:
+        for en_a, fr_m, fr_f in adjectives:
+            fr_a = fr_m if g == "m" else fr_f
+            pairs.append((f"the {en_n} is {en_a}", f"{_the(fr_n, g)} {fr_n} est {fr_a}"))
+            if extended:
+                pairs.append((f"the {en_n} is not {en_a}", f"{_the(fr_n, g)} {fr_n} n est pas {fr_a}"))
     for en_s, fr_s in SUBJECTS:
         for verb, (third, conj) in VERBS.items():
             en_v = third if en_s in ("he", "she") else verb
-            for en_n, fr_n, g in NOUNS:
-                if verb == "open" and en_n not in OPENABLE:
+            for en_n, fr_n, g in nouns:
+                if verb == "open" and en_n not in openable:
                     continue
-                pairs.append((f"{en_s} {en_v} the {en_n}", f"{conj[fr_s]} {'le' if g == 'm' else 'la'} {fr_n}"))
+                pairs.append((f"{en_s} {en_v} the {en_n}", f"{conj[fr_s]} {_the(fr_n, g)} {fr_n}"))
+                if extended:
+                    pairs.append((f"{en_s} {en_v} a {en_n}", f"{conj[fr_s]} {'un' if g == 'm' else 'une'} {fr_n}"))
     return pairs
 
 
 def train_test_split(
-    test_fraction: float = 0.2, seed: int = 0, hold_out=None
+    test_fraction: float = 0.2, seed: int = 0, hold_out=None, extended: bool = False
 ) -> tuple[list[tuple[str, str]], list[tuple[str, str]]]:
     """Hand-written PAIRS always train; templated pairs are split.
 
@@ -129,7 +153,7 @@ def train_test_split(
     """
     import random
 
-    templated = [p for p in template_pairs() if p[0] not in {e for e, _ in PAIRS}]
+    templated = [p for p in template_pairs(extended) if p[0] not in {e for e, _ in PAIRS}]
     if hold_out is None:
         rng = random.Random(seed)
         rng.shuffle(templated)

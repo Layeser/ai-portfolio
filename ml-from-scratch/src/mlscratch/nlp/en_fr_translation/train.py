@@ -35,16 +35,42 @@ class Translator:
     fr_itos: dict[int, str]
     history: dict[str, list[float]] = field(default_factory=dict)
 
-    def translate(self, sentence: str) -> str:
+    def save(self, path) -> None:
+        """Weights, vocabularies and training history in one file, to translate later without retraining."""
+        m = self.model
+        torch.save({"state_dict": m.state_dict(), "en_stoi": self.en_stoi, "fr_stoi": self.fr_stoi,
+                    "history": self.history, "pad_id": m.pad_id}, path)
+
+    @classmethod
+    def load(cls, path, device: str | None = None) -> Translator:
+        device = device or ("cuda" if torch.cuda.is_available() else "cpu")
+        ckpt = torch.load(path, map_location=device, weights_only=False)
+        model = Seq2SeqTransformer(len(ckpt["en_stoi"]), len(ckpt["fr_stoi"]), pad_id=ckpt["pad_id"]).to(device)
+        model.load_state_dict(ckpt["state_dict"])
+        model.eval()
+        fr_itos = {i: w for w, i in ckpt["fr_stoi"].items()}
+        return cls(model, ckpt["en_stoi"], ckpt["fr_stoi"], fr_itos, ckpt["history"])
+
+    def translate(self, sentence: str, beam_size: int = 1) -> str:
+        """Greedy translation (beam_size=1) or beam search; words never seen in training become <unk>."""
+        sentence = sentence.lower().strip().rstrip(".!?")
         device = next(self.model.parameters()).device
         src = torch.tensor([encode(sentence, self.en_stoi, add_bos_eos=False)], device=device)
-        ids = self.model.generate(src, bos_id=self.fr_stoi[BOS], eos_id=self.fr_stoi[EOS])
+        bos, eos = self.fr_stoi[BOS], self.fr_stoi[EOS]
+        if beam_size > 1:
+            ids = self.model.beam_search(src, bos_id=bos, eos_id=eos, beam_size=beam_size)
+        else:
+            ids = self.model.generate(src, bos_id=bos, eos_id=eos)
         return decode(ids, self.fr_itos)
 
+    def unknown_words(self, sentence: str) -> list[str]:
+        """English words the model has never seen: they are read as <unk>."""
+        return [w for w in sentence.lower().strip().rstrip(".!?").split() if w not in self.en_stoi]
 
-def exact_match(translator: Translator, pairs: list[tuple[str, str]]) -> float:
-    """Share of sentences translated word for word as the reference (greedy decoding)."""
-    return sum(translator.translate(e) == f for e, f in pairs) / max(len(pairs), 1)
+
+def exact_match(translator: Translator, pairs: list[tuple[str, str]], beam_size: int = 1) -> float:
+    """Share of sentences translated word for word as the reference (greedy decoding by default)."""
+    return sum(translator.translate(e, beam_size) == f for e, f in pairs) / max(len(pairs), 1)
 
 
 def train(
@@ -103,14 +129,30 @@ def train(
 
 
 def main():
-    train_pairs, test_pairs = train_test_split()
-    print(f"train={len(train_pairs)} pairs | held-out={len(test_pairs)} pairs")
-    translator = train(train_pairs, test_pairs)
+    import argparse
+    from pathlib import Path
 
-    print("\n=== Held-out sentences (never seen in training), greedy decoding ===")
+    ap = argparse.ArgumentParser(description="Train the EN->FR Transformer, compare greedy and beam search, save it.")
+    ap.add_argument("--extended", action="store_true", help="larger corpus: negation, un/une, elision, more words")
+    ap.add_argument("--epochs", type=int, default=150)
+    ap.add_argument("--beam", type=int, default=4, help="beam size compared with greedy decoding")
+    ap.add_argument("--save", default="outputs/en_fr/translator.pt")
+    args = ap.parse_args()
+
+    train_pairs, test_pairs = train_test_split(extended=args.extended)
+    print(f"train={len(train_pairs)} pairs | held-out={len(test_pairs)} pairs | extended={args.extended}")
+    translator = train(train_pairs, test_pairs, epochs=args.epochs)
+    save = Path(args.save)
+    save.parent.mkdir(parents=True, exist_ok=True)
+    translator.save(save)
+    print(f"saved {save}")
+
+    print(f"\nheld-out exact match: greedy {exact_match(translator, test_pairs):.3f} | "
+          f"beam {args.beam} {exact_match(translator, test_pairs, args.beam):.3f}")
+    print("\n=== Held-out sentences (never seen in training) ===")
     for en, fr in test_pairs[:10]:
-        out = translator.translate(en)
-        print(f"{'ok ' if out == fr else 'err'}  {en:28s} → {out:28s} (ref: {fr})")
+        g, b = translator.translate(en), translator.translate(en, args.beam)
+        print(f"{'ok ' if g == fr else 'err'}  {en:30s} greedy: {g:30s} beam: {b:30s} (ref: {fr})")
 
 
 if __name__ == "__main__":
