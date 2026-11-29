@@ -30,9 +30,15 @@ class GroqLLM:
 
     def __init__(self, model: str | None = None, api_key: str | None = None, max_attempts: int = 6,
                  temperature: float = 0.0):
+        from dotenv import load_dotenv
         from groq import Groq
 
-        self.client = Groq(api_key=api_key or os.environ["GROQ_API_KEY"], timeout=60, max_retries=0)
+        load_dotenv()  # reads GROQ_API_KEY from a .env file in the current folder or above, if there is one
+        api_key = api_key or os.getenv("GROQ_API_KEY")
+        if not api_key:
+            raise RuntimeError("GROQ_API_KEY is not set: copy .env.example to .env and put your Groq key in it "
+                               "(free key on https://console.groq.com/keys), or export GROQ_API_KEY.")
+        self.client = Groq(api_key=api_key, timeout=60, max_retries=0)
         self.model = model or os.getenv("AGENT_LLM_MODEL", "qwen/qwen3.8-27b")
         self.max_attempts = max_attempts
         self.temperature = temperature
