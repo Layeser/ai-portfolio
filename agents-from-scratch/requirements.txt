@@ -1,0 +1,9 @@
+groq>=0.9
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2
+httpx>=0.27
+gradio>=5.50,<6
+huggingface-hub>=1.16,<2
+pytest>=8
+ruff>=0.5

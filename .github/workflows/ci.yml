@@ -40,6 +40,9 @@ jobs:
           - project: two-stage-detectors
             install: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt
             test: pytest -q
+          - project: agents-from-scratch
+            install: pip install -r requirements.txt
+            test: pytest -q
           - project: yolo-from-scratch
             install: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt pytest
             test: pytest -q
