@@ -89,7 +89,7 @@ pip install -r requirements.txt
 python -m t2m.train --epochs 40     # writes artifacts/ (model, normaliser, split, metrics)
 python -m t2m.report                # figure
 uvicorn t2m.api:app                 # search service
-pytest -q                           # 7 tests on synthetic motions (split, normaliser, crop/mask, metrics, loss, training + API)
+pytest -q                           # 10 tests on synthetic motions (split, normaliser, crop/mask, metrics, loss, training + API, weights)
 ```
 
 ## Limitations and next steps

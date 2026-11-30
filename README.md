@@ -1,9 +1,13 @@
 # Sekou Kaba — AI Engineer portfolio
 
-AI engineer (Centrale Lille × Centrale Casablanca double degree). I build AI systems end to end:
-from data and models to APIs, monitoring and LLM agents, evaluated with numbers rather than demos.
+I build AI systems that run in production, and I prove they work with numbers.
 
-[LinkedIn](https://www.linkedin.com/in/sekou-kaba-ai) · sekou.kaba.pro@gmail.com · Lille / Paris
+15 projects, from data to deployed API. Results are measured on data the models never saw and compared with a
+baseline, and the limits are written down. Over 200 tests run in CI and the trained weights are published: nothing has
+to be taken on trust.
+
+[Website](https://layeser.github.io) · [LinkedIn](https://www.linkedin.com/in/sekou-kaba-ai) · sekou.kaba.pro@gmail.com ·
+Centrale Lille × Centrale Casablanca
 
 ---
 
@@ -27,7 +31,18 @@ explicit refusal when the documents do not contain the answer.
 * **98.3 %** answer accuracy and **100 %** correct citations on a 66-question gold set (incl. paraphrases); **0 %** false refusals and **8/8** unanswerable questions refused
 * Every design choice decided by ablation: BM25 alone collapses on paraphrases (hit@1 0.36), `bge-m3` dense reaches 0.93, and the reranker's small gain is reported honestly
 * Guardrails: Prompt Guard 2 + patterns (each missed attacks the other caught), LLM-judge faithfulness (caught a subtle hallucination)
-* `bge-m3` `bge-reranker-v2-m3` `Chroma` `BM25` `Groq` `FastAPI` `Gradio` `Docker` · 15 tests
+* * Answers streamed token by token; API and chat UI started together with Docker Compose
+* `bge-m3` `bge-reranker-v2-m3` `Chroma` `BM25` `Groq` `FastAPI` `Gradio` `Docker` · 20 tests
+
+### [Agents from scratch — an LLM assistant for a company, without a framework](./agents-from-scratch/)
+
+An assistant that answers employees' HR, travel and IT questions and acts on company systems (IT tickets, meeting
+rooms, leave requests) **only after the employee approves**. Every block of an agent written by hand, in plain Python.
+
+* **15 / 15** company scenarios passed, checked in code (right tools called, right facts, right database state), never by an LLM judge
+* Tool calling, ReAct loop, session and long-term memory, reflection, plan-and-execute, role-based guardrails
+* Chat UI showing the agent's reasoning and tool calls, with Approve / Decline buttons before any action
+* `Python` `Groq (Qwen)` `SQLite` `BM25` `FastAPI` `Gradio` `Docker` · 24 tests
 
 ---
 
@@ -55,7 +70,6 @@ The from-scratch projects ship one-page explainers anchored in their code and me
 
 | Project | What it shows |
 |---|---|
-| [agents-from-scratch](./agents-from-scratch/) | LLM agent for a company's employees built without a framework: tool calling, ReAct, session + long-term memory, reflection, plan-and-execute, role guardrails and human approval before any action; API, chat UI with the agent's trace, Docker Compose. **15 / 15** company scenarios passed (Qwen 3.8 27B), checked in code: tools, facts, database state |
 | [llm-finetuning](./llm-finetuning/) | LoRA fine-tuning (PEFT) of Qwen2.5-1.5B-Instruct for receipt → JSON extraction (CORD v2): answer-only loss, epoch chosen on validation, merged adapter behind an async FastAPI service. Field F1 **0.54 → 0.87** on test, 45 % of receipts fully right (0 % zero-shot), 4× faster |
 | [langchain-tool-agents](./langchain-tool-agents/) | Compact tool-calling agent (LangChain 1.x), offline timezone tool, tested end to end |
 | [reddit-riddles-llm](./reddit-riddles-llm/) | LLM-based reference extraction and evaluation (semantic similarity, LLM judge) |

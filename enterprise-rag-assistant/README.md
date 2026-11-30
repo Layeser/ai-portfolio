@@ -155,7 +155,7 @@ src/ragassist/
 ├── llm.py                   Groq client with rate-limit back-off
 ├── evaluate.py              all metrics, calibration, figures
 ├── api.py / ui.py           FastAPI and Gradio
-tests/test_core.py           15 tests (text normalisation, chunking, RRF, guardrails, pipeline, API contract)
+tests/                       20 tests (text normalisation, chunking, RRF, BM25 persistence, guardrails, pipeline, streaming, API contract)
 ```
 
 ## Limitations
