@@ -17,6 +17,7 @@ method.
 | Variational autoencoder | [vae.md](vae.md) | three changes that turn an autoencoder into a generator; the β trade-off measured |
 | LeNet-5 | [lenet.md](lenet.md) | one image through the network, shape by shape; a schedule worth 0.4 point (99.20 %) |
 | ResNet-18 | [resnet.md](resnet.md) | the degradation experiment reproduced: plain-34 trains worse than plain-18, ResNet-34 does not |
+| BPE tokenizer | [bpe_tokenizer.md](bpe_tokenizer.md) | no unknown word, 69 % more tokens for a language absent from training |
 | EN→FR Transformer | [transformer.md](transformer.md) | translates sentences it never saw, and a measured case where it cannot |
 
 Regenerate every figure and number:

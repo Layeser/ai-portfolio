@@ -33,6 +33,7 @@ ml-from-scratch/src/mlscratch/
 │   ├── lenet.py
 │   └── resnet.py
 ├── nlp/
+│   ├── bpe.py               # byte-level BPE tokenizer
 │   └── en_fr_translation/   # toy parallel data + seq2seq Transformer
 └── utils/common.py
 ```
@@ -54,7 +55,7 @@ PYTHONPATH=src python scripts/make_dl_figures.py   # neural networks: ~1 h on a 
 
 ## Correctness: checked against scikit-learn
 
-Writing an algorithm from the maths only counts if it gives the right answer. `tests/` (42 tests, ~15 s on CPU,
+Writing an algorithm from the maths only counts if it gives the right answer. `tests/` (53 tests, ~30 s on CPU,
 run in CI) compares every classical model with its scikit-learn reference, with explicit tolerances:
 
 | Model | Check |
@@ -129,6 +130,19 @@ from mlscratch.nlp.en_fr_translation.train import Translator
 t = Translator.load("outputs/en_fr/translator.pt")
 t.translate("we open the car")               # greedy
 t.translate("we open the car", beam_size=4)  # beam search
+```
+
+## NLP — byte-pair encoding tokenizer
+
+[`bpe.py`](src/mlscratch/nlp/bpe.py): the byte-level BPE of GPT-2 (regex pre-split, merges learned from 256 bytes,
+incremental pair counts, special tokens, save / load). Trained on *Pride and Prejudice*, a 4,096-token vocabulary
+carries 3.2 bytes per token on an unseen English book and leaves **no unknown word**, where a word-level vocabulary
+of the same size misses 13.5 % of that book's words. A tokenizer trained on English needs 69 % more tokens for French.
+Notes: [docs/bpe_tokenizer.md](docs/bpe_tokenizer.md).
+
+```bash
+PYTHONPATH=src python scripts/make_bpe_figures.py                              # measurements, ~1 min on CPU
+python -m mlscratch.nlp.bpe data/gutenberg/en_pride.txt --vocab-size 4096      # train and save a tokenizer
 ```
 
 ## What is intentionally *not* here
