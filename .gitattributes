@@ -1,0 +1,2 @@
+# Notebooks are demos: count the repository by its code, not by notebook size
+*.ipynb linguist-documentation
