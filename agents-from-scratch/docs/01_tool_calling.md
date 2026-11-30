@@ -87,7 +87,9 @@ with any model:
 
 - a reply that Groq cannot parse is returned to the agent marked `<unparsed>`, as a format error, never as an answer;
 - untagged text is accepted as the final answer only **after** at least one tool result: before that, it can only be a
-  guess (one reply read "You have **X** paid-leave days remaining").
+  guess (one reply read "You have **X** paid-leave days remaining"). The `<thought>` block is removed from such text,
+  and a `<final>` whose closing tag is missing counts as the answer: one Qwen reply did both, and without this the
+  employee would have read the model's reasoning.
 
 ## Limits of the approach
 

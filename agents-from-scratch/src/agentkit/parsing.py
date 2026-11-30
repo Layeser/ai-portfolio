@@ -43,10 +43,20 @@ def _json(payload: str):
     return json.loads(payload)
 
 
+def without_thought(text: str) -> str:
+    """The text with its <thought> block removed: what is left is meant for the user."""
+    return re.sub(r"<thought>.*?(</thought>|\Z)", "", text, flags=re.DOTALL | re.IGNORECASE).strip()
+
+
 def parse_reply(text: str) -> Reply:
     reply = Reply(thought=_tag(text, "thought") or "")
     final = _tag(text, "final")
     tools = _tag(text, "tools")
+    if final is None and tools is None:
+        # Models often stop right after the answer and forget the closing tag: <final>... until the end is an answer.
+        unclosed = re.search(r"<final>(.*)\Z", text, re.DOTALL | re.IGNORECASE)
+        if unclosed and unclosed.group(1).strip():
+            final = unclosed.group(1).strip()
     if final is not None and tools is not None:
         raise FormatError("reply contains both <tools> and <final>: either call tools or answer, not both")
     if final is not None:

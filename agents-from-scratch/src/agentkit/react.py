@@ -20,7 +20,7 @@ from dataclasses import dataclass, field
 from agentkit.guardrails import Guard, User
 from agentkit.llm import LLM
 from agentkit.memory import LongTermMemory, ShortTermMemory
-from agentkit.parsing import FormatError, Reply, ToolCall, parse_reply
+from agentkit.parsing import FormatError, Reply, ToolCall, parse_reply, without_thought
 from agentkit.tools import ToolRegistry, ToolResult
 
 PROTOCOL = """You work in steps. At each step reply with exactly:
@@ -143,11 +143,12 @@ class ReActAgent:
             try:
                 reply = parse_reply(raw)
             except FormatError as exc:
-                if (raw.strip() and not raw.startswith("<unparsed>") and str(exc).startswith("reply has neither")
+                answer = without_thought(raw)
+                if (answer and not raw.startswith("<unparsed>") and str(exc).startswith("reply has neither")
                         and any(s.observations for s in run.steps)):
-                    # Untagged text after tool results is the answer, written without its tags: accept it. Before any
-                    # observation it is refused, because it can only be a guess (e.g. a made-up number).
-                    reply = Reply(final=raw.strip())
+                    # Untagged text after tool results is the answer, written without its tags: accept it, minus the
+                    # model's reasoning. Before any observation it is refused: it can only be a guess (a made-up number).
+                    reply = Reply(final=answer)
                 else:
                     step.error = str(exc)
                     self._observe(run, {"format_error": str(exc), "hint": "reply again, following the format exactly"})

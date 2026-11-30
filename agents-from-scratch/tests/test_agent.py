@@ -171,3 +171,18 @@ def test_untagged_text_is_an_answer_only_after_tool_results():
     a, _, _ = agent(["You have X days.", call("get_leave_balance"), "You have 18.5 days."])
     run = a.run("balance?", CLAIRE)
     assert run.steps[0].error and run.answer == "You have 18.5 days."  # the guess before any tool is refused
+
+
+def test_reasoning_never_reaches_the_employee():
+    # The real failure: <final> opened and never closed, after a <thought> block.
+    unclosed = "<thought>He has 4 days, the request needs 5.</thought>\n<final>You have 4.0 days left, the request needs 5."
+    a, _, _ = agent([call("get_leave_balance"), unclosed])
+    run = a.run("leave from 14 to 18 December?", LUCAS)
+    assert run.status == "answered" and run.answer == "You have 4.0 days left, the request needs 5."
+    # Untagged text after a <thought> block: the answer keeps the text, not the reasoning.
+    b, _, _ = agent([call("get_leave_balance"), "<thought>I can answer now.</thought> You have 18.5 days."])
+    assert b.run("balance?", CLAIRE).answer == "You have 18.5 days."
+    # A reply that is only reasoning is not an answer: the model is asked to follow the format.
+    c, _, _ = agent([call("get_leave_balance"), "<thought>still thinking</thought>", final("You have 18.5 days.")])
+    run = c.run("balance?", CLAIRE)
+    assert run.answer == "You have 18.5 days." and run.steps[1].error.startswith("reply has neither")

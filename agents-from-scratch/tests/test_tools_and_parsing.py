@@ -57,3 +57,10 @@ def test_parse_reply_reads_thought_calls_and_final():
 def test_malformed_replies_raise_a_format_error(bad):
     with pytest.raises(FormatError):
         parse_reply(bad)
+
+
+def test_an_unclosed_final_tag_at_the_end_is_the_answer():
+    r = parse_reply("<thought>done</thought><final>You have 4 days left.\n")
+    assert r.final == "You have 4 days left." and r.thought == "done"
+    with pytest.raises(FormatError):
+        parse_reply("<thought>done</thought><final>")  # an empty answer is still a format error

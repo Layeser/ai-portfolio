@@ -47,7 +47,7 @@ Results and their reading are in the [README](../README.md#evaluation).
 
 ## Tests without a model
 
-The 24 tests (`tests/`) drive the agent with `ScriptedLLM`, which replays prepared replies. They check the mechanics
+The 26 tests (`tests/`) drive the agent with `ScriptedLLM`, which replays prepared replies. They check the mechanics
 deterministically, without network or API key, in CI: tool schemas and validation, malformed replies, the step
 budget, approve / decline, role and data rules, memory persistence and isolation, the review, the plan, and the API
 contract.

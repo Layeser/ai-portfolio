@@ -71,7 +71,7 @@ What the runs show:
 ```bash
 pip install -r requirements.txt
 cp .env.example .env            # GROQ_API_KEY (free tier is enough)
-make test                       # 24 tests, scripted LLM: no key, no network
+make test                       # 26 tests, scripted LLM: no key, no network
 make ui                         # chat + trace + approve: http://127.0.0.1:7860
 make serve                      # API: http://127.0.0.1:8000/docs
 make eval                       # the 15 scenarios on Groq -> reports/

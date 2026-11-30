@@ -42,7 +42,7 @@ rooms, leave requests) **only after the employee approves**. Every block of an a
 * **15 / 15** company scenarios passed, checked in code (right tools called, right facts, right database state), never by an LLM judge
 * Tool calling, ReAct loop, session and long-term memory, reflection, plan-and-execute, role-based guardrails
 * Chat UI showing the agent's reasoning and tool calls, with Approve / Decline buttons before any action
-* `Python` `Groq (Qwen)` `SQLite` `BM25` `FastAPI` `Gradio` `Docker` · 24 tests
+* `Python` `Groq (Qwen)` `SQLite` `BM25` `FastAPI` `Gradio` `Docker` · 26 tests
 
 ---
 
