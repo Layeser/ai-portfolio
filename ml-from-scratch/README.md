@@ -32,6 +32,7 @@ ml-from-scratch/src/mlscratch/
 │   ├── vae.py
 │   ├── lenet.py
 │   └── resnet.py
+├── captioning/         # frozen ResNet-50 + Transformer decoder, BLEU from scratch (Flickr8k)
 ├── nlp/
 │   ├── bpe.py               # byte-level BPE tokenizer
 │   └── en_fr_translation/   # toy parallel data + seq2seq Transformer
@@ -55,7 +56,7 @@ PYTHONPATH=src python scripts/make_dl_figures.py   # neural networks: ~1 h on a 
 
 ## Correctness: checked against scikit-learn
 
-Writing an algorithm from the maths only counts if it gives the right answer. `tests/` (53 tests, ~30 s on CPU,
+Writing an algorithm from the maths only counts if it gives the right answer. `tests/` (62 tests, ~30 s on CPU,
 run in CI) compares every classical model with its scikit-learn reference, with explicit tolerances:
 
 | Model | Check |
@@ -143,6 +144,20 @@ Notes: [docs/bpe_tokenizer.md](docs/bpe_tokenizer.md).
 ```bash
 PYTHONPATH=src python scripts/make_bpe_figures.py                              # measurements, ~1 min on CPU
 python -m mlscratch.nlp.bpe data/gutenberg/en_pride.txt --vocab-size 4096      # train and save a tokenizer
+```
+
+## Vision + language — image captioning
+
+[`captioning/`](src/mlscratch/captioning/): a frozen ResNet-50 turns a photo into 7×7 region vectors, and a
+Transformer decoder (the translator's) writes the caption through cross-attention, with the BPE tokenizer above.
+Trained on Flickr8k (6,000 photos, five human captions each); BLEU written from the paper and checked against NLTK.
+Test BLEU-4 **23.1** with beam search, against 9.6 for copying the caption of the most similar training photo; a human
+caption scores 21.0 against the four others, the model 19.2 against the same four.
+Notes: [docs/image_captioning.md](docs/image_captioning.md); demo: [`notebooks/caption.ipynb`](notebooks/caption.ipynb).
+
+```bash
+python -m mlscratch.captioning.train                 # downloads Flickr8k (1 GB), ~12 min on a GPU
+PYTHONPATH=src python scripts/make_caption_figures.py
 ```
 
 ## What is intentionally *not* here

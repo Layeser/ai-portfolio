@@ -19,6 +19,7 @@ method.
 | ResNet-18 | [resnet.md](resnet.md) | the degradation experiment reproduced: plain-34 trains worse than plain-18, ResNet-34 does not |
 | BPE tokenizer | [bpe_tokenizer.md](bpe_tokenizer.md) | no unknown word, 69 % more tokens for a language absent from training |
 | EN→FR Transformer | [transformer.md](transformer.md) | translates sentences it never saw, and a measured case where it cannot |
+| Image captioning | [image_captioning.md](image_captioning.md) | BLEU-4 23.1 on Flickr8k, compared with baselines and with human captions |
 
 Regenerate every figure and number:
 

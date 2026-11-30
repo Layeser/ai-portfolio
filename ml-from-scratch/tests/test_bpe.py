@@ -68,6 +68,12 @@ def test_special_tokens_are_kept_whole():
     assert ids.count(eot) == 1 and tok.decode(ids) == "the cat<|endoftext|>the rat"
 
 
+def test_several_special_tokens_get_distinct_ids_after_the_merges():
+    tok = BPETokenizer(special_tokens=["<pad>", "<bos>", "<eos>"]).train(TEXT, 400)
+    assert sorted(tok.special.values()) == list(range(tok.vocab_size - 3, tok.vocab_size))
+    assert max(tok.vocab) == tok.vocab_size - 1
+
+
 def test_save_load_roundtrip(tmp_path):
     tok = BPETokenizer(special_tokens=["<|endoftext|>"]).train(TEXT, 300)
     tok.save(tmp_path / "tok.json")

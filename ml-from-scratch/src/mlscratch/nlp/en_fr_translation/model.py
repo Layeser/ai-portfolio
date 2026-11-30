@@ -116,6 +116,10 @@ class Seq2SeqTransformer(nn.Module):
         device = src.device
         src_pad = self._pad_mask(src)
         memory = self.encoder(self.pos(self.src_emb(src) * math.sqrt(self.d_model)), src_key_padding_mask=src_pad)
+
+        def normalised(c):
+            return c[1] / (((5 + len(c[0]) - 1) / 6) ** length_penalty)
+
         beams: list[tuple[list[int], float]] = [([bos_id], 0.0)]
         finished: list[tuple[list[int], float]] = []
         for _ in range(max_len):
@@ -136,11 +140,11 @@ class Seq2SeqTransformer(nn.Module):
                 (finished if seq[-1] == eos_id else beams).append((seq, score))
                 if len(beams) == beam_size:
                     break
-            if not beams or len(finished) >= beam_size:
+            # Stop once enough outputs are finished and the best of them beats every running beam (a common
+            # heuristic). Stopping at the first beam_size finished outputs could drop the best one.
+            if not beams or (len(finished) >= beam_size
+                             and max(map(normalised, finished)) >= max(map(normalised, beams))):
                 break
-
-        def normalised(c):
-            return c[1] / (((5 + len(c[0]) - 1) / 6) ** length_penalty)
 
         return max(finished or beams, key=normalised)[0]
 

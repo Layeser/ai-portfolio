@@ -107,8 +107,8 @@ class BPETokenizer:
             counts.pop(best, None)
             if verbose and (k + 1) % 100 == 0:
                 print(f"merge {k + 1}/{n_merges}: {self.vocab[new_id]!r}")
-        for tok in list(self.special):  # special tokens get the ids after the merges
-            del self.special[tok]
+        names, self.special = list(self.special), {}
+        for tok in names:  # special tokens get the ids after the merges
             self.add_special(tok)
         return self
 
