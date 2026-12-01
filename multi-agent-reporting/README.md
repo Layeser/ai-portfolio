@@ -7,6 +7,8 @@ produced, and sends it back to the writer.
 
 The interface shows each agent working, live, next to the report.
 
+![The report and, on the right, the live trace of each agent](reports/figures/ui.png)
+
 ```mermaid
 flowchart LR
     S["🧭 supervisor<br/>(LLM, structured output)"] -->|statistics| ST["🧮 statistics agent<br/>3 tools, numbers computed in code"]
