@@ -1,0 +1,12 @@
+# Supervisor + specialist agents (LangGraph), live trace UI (Gradio), deterministic number verification.
+# Install into the shared venv:  pip install -r requirements.txt
+langchain>=1.5,<2
+langgraph>=1.2,<2
+langchain-core>=1.0,<2
+langchain-groq>=1.2,<2
+python-dotenv>=1.0
+gradio>=5.50,<6
+
+# dev
+pytest>=8
+ruff>=0.5

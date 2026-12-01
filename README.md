@@ -2,7 +2,7 @@
 
 I build AI systems that run in production, and I prove they work with numbers.
 
-14 projects, from data to deployed API. Results are measured on data the models never saw and compared with a
+15 projects, from data to deployed API. Results are measured on data the models never saw and compared with a
 baseline, and the limits are written down. Over 200 tests run in CI and the trained weights are published: nothing has
 to be taken on trust.
 
@@ -70,6 +70,7 @@ The from-scratch projects ship one-page explainers anchored in their code and me
 
 | Project | What it shows |
 |---|---|
+| [multi-agent-reporting](./multi-agent-reporting/) | LangGraph supervisor and three agents (statistics with tools, analyst, writer) turn a sales file into a report; a code verifier traces every number and sends refused drafts back. **9 / 9** reports verified on 9 datasets with a known answer, the right growth and declining products named in 9 / 9; live trace UI |
 | [llm-finetuning](./llm-finetuning/) | LoRA fine-tuning (PEFT) of Qwen2.5-1.5B-Instruct for receipt → JSON extraction (CORD v2): answer-only loss, epoch chosen on validation, merged adapter behind an async FastAPI service. Field F1 **0.54 → 0.87** on test, 45 % of receipts fully right (0 % zero-shot), 4× faster |
 | [langchain-tool-agents](./langchain-tool-agents/) | Compact tool-calling agent (LangChain 1.x), offline timezone tool, tested end to end |
 | [reddit-riddles-llm](./reddit-riddles-llm/) | LLM-based reference extraction and evaluation (semantic similarity, LLM judge) |

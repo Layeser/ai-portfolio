@@ -49,6 +49,9 @@ jobs:
           - project: ml-from-scratch
             install: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu && pip install -r requirements.txt
             test: pytest -q
+          - project: multi-agent-reporting
+            install: pip install -r requirements.txt
+            test: pytest -q
           - project: langchain-tool-agents
             install: pip install -r requirements.txt
             test: pytest -q
