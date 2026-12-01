@@ -1,0 +1,31 @@
+{
+ "questions": 508,
+ "k": 5,
+ "backends": {
+  "keyword": {
+   "hit@1": 0.531,
+   "hit@5": 0.648,
+   "p50_ms": 7.8,
+   "p95_ms": 135.8
+  },
+  "semantic": {
+   "hit@1": 0.492,
+   "hit@5": 0.636,
+   "p50_ms": 29.1,
+   "p95_ms": 49.7
+  },
+  "hybrid": {
+   "hit@1": 0.549,
+   "hit@5": 0.679,
+   "p50_ms": 35.4,
+   "p95_ms": 83.5
+  },
+  "pinecone": {
+   "hit@1": 0.492,
+   "hit@5": 0.636,
+   "p50_ms": 29.6,
+   "p95_ms": 41.7
+  }
+ },
+ "qdrant_pinecone_top5_overlap": 0.999
+}

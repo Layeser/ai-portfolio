@@ -1,0 +1,2823 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct-AWQ",
+ "name": "awq-1.5b",
+ "mode": "fixed",
+ "questions": 200,
+ "errors": 0,
+ "accuracy": 0.545,
+ "accuracy_yes_no": 0.807,
+ "accuracy_other": 0.359,
+ "verified_share": 0.74,
+ "accuracy_when_verified": 0.703,
+ "retried_share": 0.0,
+ "strategies": {
+  "hybrid": 200
+ },
+ "p50_seconds": 0.41,
+ "total_seconds": 197.4,
+ "gpu_mib_used": 6662,
+ "runs": [
+  {
+   "id": 864,
+   "question": "How many square kilometres of continental land is Uruguay?",
+   "gold": "176.215 km��",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 47.46
+  },
+  {
+   "id": 394,
+   "question": "When did James Monroe introduce the Monroe Doctrine?",
+   "gold": "December 2, 1823",
+   "pred": "December 2, 1823",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.77
+  },
+  {
+   "id": 776,
+   "question": "Where was Theodore Roosevelt born?",
+   "gold": "28 East 20th Street in the modern-day Gramercy section of New York City",
+   "pred": "28 East 20th Street",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.59
+  },
+  {
+   "id": 911,
+   "question": "Was Wilson a remarkably effective writer and thinker?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.52
+  },
+  {
+   "id": 430,
+   "question": "Where is Adams buried?",
+   "gold": "United First Parish Church",
+   "pred": "John Adams is buried in a family crypt beneath the United First Parish Church.",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.52
+  },
+  {
+   "id": 41,
+   "question": "What is named after him?",
+   "gold": "The Celsius crater on the Moon",
+   "pred": "becquerel, bqc, mallard fillmore, teddy bear, liberty ship, log cabin republicans, lincoln national corporation, abraham lincoln automobile, abraham lincoln submarine, abraham lincoln aircraft carrier, nancy hanks, spanish civil war brigades",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.93
+  },
+  {
+   "id": 265,
+   "question": "Have more than five Presidents lived past the age of 90?",
+   "gold": "no",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.05
+  },
+  {
+   "id": 523,
+   "question": "Is there an airport in Liechtenstein?",
+   "gold": "No.",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.49
+  },
+  {
+   "id": 497,
+   "question": "Does a male leopard weigh more than a female leopard?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.55
+  },
+  {
+   "id": 414,
+   "question": "Four years after opening his shop , Watt began what?",
+   "gold": "Watt began to experiment with steam after his friend, Professor John Robison, called his attention to it.",
+   "pred": "experimenting with steam",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.55
+  },
+  {
+   "id": 802,
+   "question": "Are turtles a part of the Flying Spaghetti Monster?",
+   "gold": "*shrug*",
+   "pred": "No",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 849,
+   "question": "Is the famous dragon gate at the entrance to the district at the corner of Grant and Bush Street ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.44
+  },
+  {
+   "id": 310,
+   "question": "Did Grover Cleveland win the 1884 election?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.39
+  },
+  {
+   "id": 488,
+   "question": "How did early naturalists distinguish between leopards and panthers?",
+   "gold": "by the length of their tails",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.21
+  },
+  {
+   "id": 366,
+   "question": "Has Indonesia the world 's largest Muslim population ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.99
+  },
+  {
+   "id": 597,
+   "question": "Do sea otters live along the Pacific coast?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.72
+  },
+  {
+   "id": 223,
+   "question": "In what year were the \"Games of the XV Olympiad\" held?",
+   "gold": "1952",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.57
+  },
+  {
+   "id": 516,
+   "question": "Was Liechtenstein part of the ancient Roman province of Raetia?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.62
+  },
+  {
+   "id": 142,
+   "question": "Did Mainland Nova Scotia not come under British rule with the Treaty of Utrecht (: ; ?",
+   "gold": "no!",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.8
+  },
+  {
+   "id": 288,
+   "question": "Where is old Ghana in relation to present Ghana?",
+   "gold": "500 miles north",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 3.07
+  },
+  {
+   "id": 143,
+   "question": "Did Cartier not use the word ` Canada ' to refer to not only that village , but the entire area subject to Donnacona , Chief at Stadacona ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.81
+  },
+  {
+   "id": 773,
+   "question": "Was Thedore Roosevelt a member of the Republican Party?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.37
+  },
+  {
+   "id": 97,
+   "question": "Was Calvin Coolidge a governor of MassachuS08_setts?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.4
+  },
+  {
+   "id": 633,
+   "question": "Why do penguins \"tobaggan\"?",
+   "gold": "It conserves energy while moving quickly",
+   "pred": "penguins have approached groups of explorers without hesitation",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.56
+  },
+  {
+   "id": 818,
+   "question": "What are deposited in holes dug into mud or sand?",
+   "gold": "eggs",
+   "pred": "Turtle eggs",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.47
+  },
+  {
+   "id": 256,
+   "question": "Is Ford related with the assassination of John F. Kennedy?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.47
+  },
+  {
+   "id": 545,
+   "question": "Is it a winter sports resort?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 722,
+   "question": "Why doesn't Romania have a state religion?",
+   "gold": "Romania is a secular state",
+   "pred": "secular",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.46
+  },
+  {
+   "id": 829,
+   "question": "Was Ulysses Grant a general in the American Civil War?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.51
+  },
+  {
+   "id": 616,
+   "question": "Is an otter 's den called a holt ?",
+   "gold": "yes",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.4
+  },
+  {
+   "id": 150,
+   "question": "What is the name of a specialized species of duck adapted to catch large fish?",
+   "gold": "the smew",
+   "pred": "smew",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.42
+  },
+  {
+   "id": 317,
+   "question": "Why did Cleveland want to hide his cancer surgery from the public?",
+   "gold": "To avoid further market panic",
+   "pred": "to avoid further market panic",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.56
+  },
+  {
+   "id": 101,
+   "question": "Is Calvin Jr. older than John Coolidge?",
+   "gold": "No",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.42
+  },
+  {
+   "id": 747,
+   "question": "What does \"singa\" mean?",
+   "gold": "lion",
+   "pred": "lion",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.43
+  },
+  {
+   "id": 75,
+   "question": "What was given by Aristotle for the hardened shield like forewings?",
+   "gold": "The name \"Coleoptera\".",
+   "pred": "coleoptera",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.39
+  },
+  {
+   "id": 870,
+   "question": "Does Uruguay border French Guiana?",
+   "gold": "No",
+   "pred": "No",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.36
+  },
+  {
+   "id": 700,
+   "question": "Did the Qataris not choose as their negotiator the respected entrepreneur and long-time resident of Doha , Muhammed bin Thani ?",
+   "gold": "Yes",
+   "pred": "No",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.54
+  },
+  {
+   "id": 338,
+   "question": "When did he marry louise désirée lorieux?",
+   "gold": "1890",
+   "pred": "1890",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 483,
+   "question": "Is a leopard larger and less lanky than a cheetah?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.46
+  },
+  {
+   "id": 573,
+   "question": "Is the comic strip Mallard Fillmore named after the president ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 103,
+   "question": "What caused Calvin Jr.'s death?",
+   "gold": "heart attack",
+   "pred": "Calvin, Jr.'s death was caused by an infection that developed on a blister he got while playing tennis at the White House",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.5
+  },
+  {
+   "id": 362,
+   "question": "Are Sports in Indonesia generally male-orientated?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 444,
+   "question": "What happened in 1764?",
+   "gold": "Adams married Abigail Smith",
+   "pred": "Coulomb spent eight years directing the work, contracting tropical fever.",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.4
+  },
+  {
+   "id": 323,
+   "question": "Which election did Grover Cleveland win?",
+   "gold": "1884 and 1892 presidential elections",
+   "pred": "1892",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.38
+  },
+  {
+   "id": 625,
+   "question": "How many species of penguins are there?",
+   "gold": "between 17 and 20 living species",
+   "pred": "20",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.39
+  },
+  {
+   "id": 655,
+   "question": "How long is polar bear's guard hair?",
+   "gold": "5-15 cm",
+   "pred": "14 years",
+   "found": true,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.35
+  },
+  {
+   "id": 209,
+   "question": "Are elephants mammals?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 565,
+   "question": "How did the supporters of Henry Clay feel about Fillmore in 1848?",
+   "gold": "they were ok with him",
+   "pred": "Angered",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 904,
+   "question": "Did Wilson support desegregation?",
+   "gold": "no",
+   "pred": "No",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 453,
+   "question": "Are wild kangaroos shot for meat?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 533,
+   "question": "The Savings and Loans Bank was founded, as was the first cotton-weaving mill in what year?",
+   "gold": "1861",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.2
+  },
+  {
+   "id": 266,
+   "question": "How do kwajalein and eniwetok relate?",
+   "gold": "The Monterey supported landings at both locations.",
+   "pred": "The Kwajalein and Eniwetok were part of the landings at Kwajalein and Eniwetok.",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.53
+  },
+  {
+   "id": 63,
+   "question": "What do beetles eat?",
+   "gold": "Some are generalists, eating both plants and animals. Other beetles are highly specialised in their diet.",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.21
+  },
+  {
+   "id": 824,
+   "question": "Has this inspired genetic researchers to begin examining the turtle genome for longevity genes ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 561,
+   "question": "To whom was Millard Fillmore born to?",
+   "gold": "to Nathaniel and Phoebe Millard Fillmore",
+   "pred": "Nathaniel",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 14,
+   "question": "Who assassinated Lincoln?",
+   "gold": "John Wilkes Booth",
+   "pred": "John Wilkes Booth",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.45
+  },
+  {
+   "id": 95,
+   "question": "Was Coolidge the thirteenth President of the United States?",
+   "gold": "No",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.36
+  },
+  {
+   "id": 736,
+   "question": "Did Singapore's standard of living decrease since independence?",
+   "gold": "No, the standard living was raised.",
+   "pred": "No",
+   "found": true,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.38
+  },
+  {
+   "id": 408,
+   "question": "What happened in the election of 1816?",
+   "gold": "Monroe was elected president",
+   "pred": "Monroe was elected president in the election of 1816",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.44
+  },
+  {
+   "id": 727,
+   "question": "What do economy and law have in common?",
+   "gold": "(not sure how to answer this)",
+   "pred": "links",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.39
+  },
+  {
+   "id": 844,
+   "question": "What was from Pennsylvania?",
+   "gold": "His father",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.15
+  },
+  {
+   "id": 803,
+   "question": "How many suborders are turtles divided into?",
+   "gold": "Three.",
+   "pred": "three suborders",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 684,
+   "question": "When did Qatar become an independent state?",
+   "gold": "September 3, 1971.",
+   "pred": "September 3, 1971",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.49
+  },
+  {
+   "id": 640,
+   "question": "Are penguins astonishingly agile?",
+   "gold": "In the water they are.",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 1,
+   "question": "Did Lincoln sign the National Banking Act of 1863?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.38
+  },
+  {
+   "id": 626,
+   "question": "How are Isabelline penguins different from most penguins?",
+   "gold": "they have brown rather than black plumage",
+   "pred": "Isabelline penguins are not well camouflaged against the deep.",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.46
+  },
+  {
+   "id": 505,
+   "question": "What centred in Sierra?",
+   "gold": "The leopard men",
+   "pred": "The Leopard men",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 847,
+   "question": "Had he smoked only sporadically ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 341,
+   "question": "Who won the 1903 Nobel Prize in Physics for discovering radioactivity ?",
+   "gold": "Henri Becquerel",
+   "pred": "Antoine Henri Becquerel",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.36
+  },
+  {
+   "id": 249,
+   "question": "Did ford attend the University of Michigan?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.35
+  },
+  {
+   "id": 884,
+   "question": "Is Uruguay 's oldest church in San Carlos , Maldonado ?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.29
+  },
+  {
+   "id": 333,
+   "question": "Did the team , sedating Cleveland with nitrous oxide -LRB- laughing gas -RRB- , not remove his upper left jaw and portions of his hard palate ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 720,
+   "question": "What is the largest ethnic minority in Romania?",
+   "gold": "Hungarians",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.08
+  },
+  {
+   "id": 64,
+   "question": "What are the similarities between beetles and grasshoppers?",
+   "gold": "mouthparts",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.02
+  },
+  {
+   "id": 195,
+   "question": "How long may elephants live?",
+   "gold": "70 years",
+   "pred": "70 years",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.33
+  },
+  {
+   "id": 581,
+   "question": "Can otters survive in cold water?",
+   "gold": "yes",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.0
+  },
+  {
+   "id": 227,
+   "question": "Is Matti Vanhanen the Prime Minister of Finland?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 244,
+   "question": "What is a country with which Finland is involved in an international conflict?",
+   "gold": "Finland is not involved in international conflicts or border disputes.",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.01
+  },
+  {
+   "id": 822,
+   "question": "These projections , called papillae , have what?",
+   "gold": "a rich blood supply",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.9
+  },
+  {
+   "id": 145,
+   "question": "Is it the world 's second largest country by total area?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.34
+  },
+  {
+   "id": 839,
+   "question": "Grant was elected president as a Republican in what year?",
+   "gold": "1868",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.38
+  },
+  {
+   "id": 556,
+   "question": "How long after the death of his first wife did Fillmore marry Caroline McIntosh?",
+   "gold": "where is the death date of his first wife?",
+   "pred": "after the death of his first wife",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 458,
+   "question": "What are vehicles that frequent isolated roads often fitted with?",
+   "gold": "roo bars",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.3
+  },
+  {
+   "id": 93,
+   "question": "Of what state was Coolidge governor?",
+   "gold": "MassachuS08_setts",
+   "pred": "Massachusetts",
+   "found": true,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.44
+  },
+  {
+   "id": 82,
+   "question": "Is the study of beetles called coleopterology , and its practitioners are coleopterists ?",
+   "gold": "Yes.",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.55
+  },
+  {
+   "id": 327,
+   "question": "Is it true that he sent in federal troops to chicago?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.53
+  },
+  {
+   "id": 520,
+   "question": "Has Leichtenstein worked to promote the county's image by prosecuting international money-laundering?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.62
+  },
+  {
+   "id": 501,
+   "question": "What was one of the many species described in Linnaeus's 18th-century work, Systema Naturae?",
+   "gold": "Felis pardus",
+   "pred": "Felis pardus",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.46
+  },
+  {
+   "id": 111,
+   "question": "Have there been other US presidents that have visited Cuba?",
+   "gold": "No",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.48
+  },
+  {
+   "id": 308,
+   "question": "Forward, erect ears and slightly bristle hackles are a sign of what in wolves?",
+   "gold": "Dominance",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.24
+  },
+  {
+   "id": 564,
+   "question": "How did Fillmore ascend to the presidency?",
+   "gold": "upon the death of the sitting president, Taylor",
+   "pred": "upon the sudden and unexpected death of President Taylor",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.3
+  },
+  {
+   "id": 298,
+   "question": "What is surplus killing?",
+   "gold": "Surplus killing is defined as the killing of several prey animals too numerous to eat at one sitting.",
+   "pred": "the killing of several prey animals too numerous to eat at one sitting.",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.39
+  },
+  {
+   "id": 723,
+   "question": "Why wasn't Romania neutral during World War II?",
+   "gold": "it received a Soviet ultimatum",
+   "pred": "Soviet Ultimata and Replies",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.44
+  },
+  {
+   "id": 127,
+   "question": "Where is the most densely populated part of Canada?",
+   "gold": "The most densely populated part of the country is the Quebec City-Windsor Corridor along the Great Lakes and Saint Lawrence River in the southeast.",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.94
+  },
+  {
+   "id": 560,
+   "question": "Where was Millard Fillmore born?",
+   "gold": "in a log cabin in Summerhill, New York",
+   "pred": "Summerhill",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.3
+  },
+  {
+   "id": 340,
+   "question": "Was Becquerel born in Paris into a family which, including he and his son Jean, produced four generations of scientists?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.39
+  },
+  {
+   "id": 553,
+   "question": "What is The Remarkable Millard Fillmore?",
+   "gold": "A fake biography based on real events that happened in Fillmore's life.",
+   "pred": "A fake biography",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.29
+  },
+  {
+   "id": 208,
+   "question": "What land animal has the largest brain?",
+   "gold": "elephant",
+   "pred": "elephant",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 893,
+   "question": "When was Woodrow Wilson born?",
+   "gold": "December 28, 1856",
+   "pred": "1856",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 617,
+   "question": "Have most otters fish as the primary item in their diet , supplemented by frogs , crayfish and crabs ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 823,
+   "question": "The eggs of the largest species are what?",
+   "gold": "spherical",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.02
+  },
+  {
+   "id": 601,
+   "question": "What is an otter's den called?",
+   "gold": "Holt",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.96
+  },
+  {
+   "id": 294,
+   "question": "What kinds of coats do wolves have?",
+   "gold": "bulky coats with two layers",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.99
+  },
+  {
+   "id": 455,
+   "question": "Do kangaroos have many natural predators?",
+   "gold": "no",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.33
+  },
+  {
+   "id": 834,
+   "question": "What was Grant's political affiliation?",
+   "gold": "Republican",
+   "pred": "Republican",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.39
+  },
+  {
+   "id": 610,
+   "question": "Are otters very active?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.34
+  },
+  {
+   "id": 916,
+   "question": "Was Wilson , a staunch opponent of antisemitism , sympathetic to the plight of Jews , especially in Poland and in France ?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.39
+  },
+  {
+   "id": 324,
+   "question": "Who were Grover Cleveland's parents?",
+   "gold": "Cleveland was born in Caldwell, New Jersey to the Reverend Richard Cleveland and Anne Neal.",
+   "pred": "Stephen Grover",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 589,
+   "question": "Is otter a kind of mammal?",
+   "gold": "yes",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.95
+  },
+  {
+   "id": 247,
+   "question": "Was Gerald Ford a member of Delta Kappa Epsilon?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.28
+  },
+  {
+   "id": 297,
+   "question": "Why do wolves howl?",
+   "gold": "Howling helps pack members keep in touch, allowing them to communicate effectively in thickly forested areas or over great distances. Howling also helps to call pack members to a specific location. Howling can also serve as a declaration of territory, as shown in a dominant wolf&apos;s tendency to respond to a human imitation of a \"rival\" wolf in an area the wolf considers its own.",
+   "pred": "Wolves howl because they help pack members keep in touch, allow them to communicate effectively in thickly forested areas or over great distances.",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.49
+  },
+  {
+   "id": 188,
+   "question": "What is the estimated population of Egypt?",
+   "gold": "More than 78 million.",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.97
+  },
+  {
+   "id": 193,
+   "question": "Are elephants good swimmers?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 191,
+   "question": "Are elephants the largest land animals alive today?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 33,
+   "question": "Was Amedeo Avogadro born in Turin August 9th 1776 to a noble ancient family of Piedmont, Italy?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 627,
+   "question": "Are penguins birds?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.26
+  },
+  {
+   "id": 672,
+   "question": "Are studies insufficient evidence for global protection?",
+   "gold": "It is arguable.",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.34
+  },
+  {
+   "id": 866,
+   "question": "Why was the capital of Uruguay founded?",
+   "gold": "For a military stronghold.",
+   "pred": "as a military stronghold",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.33
+  },
+  {
+   "id": 487,
+   "question": "Where do leopards often hide their kills?",
+   "gold": "in dense vegetation",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.04
+  },
+  {
+   "id": 70,
+   "question": "What is the study of beetles called?",
+   "gold": "coleopterology",
+   "pred": "coleopterology",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.34
+  },
+  {
+   "id": 91,
+   "question": "What period of rapid economic growth did the United States experience during Coolidge's presidency?",
+   "gold": "the Roaring Twenties",
+   "pred": "the Roaring Twenties",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.38
+  },
+  {
+   "id": 695,
+   "question": "Is Qatar bordered by Saudi Arabia to the south?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.3
+  },
+  {
+   "id": 775,
+   "question": "Did Theodore Roosevelt go to Harvard?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 133,
+   "question": "What was Canada's most important industry until the 1800s?",
+   "gold": "The fur trade",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.01
+  },
+  {
+   "id": 153,
+   "question": "Who is Daffy Duck?",
+   "gold": "A silly cartoon character",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.17
+  },
+  {
+   "id": 39,
+   "question": "What happened in 1833?",
+   "gold": "Avogadro had been recalled to Turin university",
+   "pred": "Avogadro was recalled to Turin university",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.36
+  },
+  {
+   "id": 833,
+   "question": "Where was Grant born?",
+   "gold": "Point Pleasant, Ohio",
+   "pred": "Point Pleasant, Ohio",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.38
+  },
+  {
+   "id": 716,
+   "question": "Did Romania declare neutrality during World War I?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.44
+  },
+  {
+   "id": 821,
+   "question": "Is aquatic respiration in Australian freshwater turtles being studied?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.43
+  },
+  {
+   "id": 699,
+   "question": "Was Qatar University founded in 1973 ?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.35
+  },
+  {
+   "id": 400,
+   "question": "Is it true that he practiced law in fredericksburg?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.48
+  },
+  {
+   "id": 890,
+   "question": "Did Woodrow Wilson create the League of Nations?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.44
+  },
+  {
+   "id": 537,
+   "question": "Was Liechtenstein completed in November 2000?",
+   "gold": "No",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 282,
+   "question": "What is the weather like at Lake Volta?",
+   "gold": "Warm and comparatively dry",
+   "pred": "hot and dry",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.25
+  },
+  {
+   "id": 534,
+   "question": "What enjoys one of the world's highest standards of living?",
+   "gold": "Liechtenstein's population",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.96
+  },
+  {
+   "id": 241,
+   "question": "What is the most extensively celebrated holiday?",
+   "gold": "Christmas",
+   "pred": "Christmas",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 220,
+   "question": "Is the most read newspaper in Finland Taloussanomat?",
+   "gold": "no",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 796,
+   "question": "What do all turtles and tortoises breathe?",
+   "gold": "air",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.95
+  },
+  {
+   "id": 603,
+   "question": "How do otters keep themselves warm without blubber?",
+   "gold": "A layer of air trapped in their fur.",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.89
+  },
+  {
+   "id": 429,
+   "question": "With what party did Adams run for presidency?",
+   "gold": "The Federalist Party",
+   "pred": "Federalist Party",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.3
+  },
+  {
+   "id": 593,
+   "question": "Where does the word \"otter\" derive from?",
+   "gold": "The word \"otter\" derives from the Old English word otr, otor or oter.",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.97
+  },
+  {
+   "id": 281,
+   "question": "What are the two subfamilies of the Native Ghanaian languages?",
+   "gold": "Kwa and Gur",
+   "pred": "Kwa",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.33
+  },
+  {
+   "id": 461,
+   "question": "Is a Kangaroo a Marsupial?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 504,
+   "question": "Is the leopard solitary?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 676,
+   "question": "The bears sometimes what?",
+   "gold": "They sometimes have problems with various skin diseases with dermatitis caused sometimes by mites or other parasites.",
+   "pred": "have problems with various skin diseases",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.36
+  },
+  {
+   "id": 656,
+   "question": "What is cause of polar bear's skin diseases?",
+   "gold": "mites or other parasites",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.96
+  },
+  {
+   "id": 717,
+   "question": "Does Romania share the same language with Moldova?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.34
+  },
+  {
+   "id": 365,
+   "question": "Is Pencak Silat an Indonesian martial art ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 84,
+   "question": "Can beetles be found in almost all habitats?",
+   "gold": "Yes.",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.3
+  },
+  {
+   "id": 332,
+   "question": "Did the Department of the Interior not charge that the rights of way for this land must be returned to the public because the railroads failed to extend their lines according to agreements ?",
+   "gold": "yes",
+   "pred": "No",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.36
+  },
+  {
+   "id": 907,
+   "question": "What was Scots-Irish and Scottish?",
+   "gold": "His ancestry",
+   "pred": "Scottish",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 118,
+   "question": "What was the Consitution Act formerly called?",
+   "gold": "The British North America Act.",
+   "pred": "British North America Act",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.34
+  },
+  {
+   "id": 498,
+   "question": "What is the difference between leopards and cheetahs?",
+   "gold": "The leopard has roS08_settes rather than cheetah's simple spots and the leopard is larger and less lanky than the cheetah.",
+   "pred": "The leopard has rosettes rather than cheetah's simple spots, but they lack internal spots, unlike the jaguar.",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.51
+  },
+  {
+   "id": 816,
+   "question": "What are turtle eggs covered in when they incubate?",
+   "gold": "Mud or Sand",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.94
+  },
+  {
+   "id": 645,
+   "question": "Is the smallest penguin species the Little Blue Penguin -LRB- also known as the Fairy Penguin -RRB- , which stands around 40 cm tall -LRB- 16 in -RRB- and weighs 1 kg -LRB- 2.2 lb -RRB- ?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.44
+  },
+  {
+   "id": 343,
+   "question": "Did one places between the phosphorescent substance and the paper a piece of money or a metal screen not pierce with a cut-out design ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.61
+  },
+  {
+   "id": 194,
+   "question": "How many living species of African Elephants are there?",
+   "gold": "2",
+   "pred": "two",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.42
+  },
+  {
+   "id": 248,
+   "question": "Did ford get an award called \"Congressman's congressman\"?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.54
+  },
+  {
+   "id": 16,
+   "question": "Who was the general in charge at the Battle of Antietam?",
+   "gold": "General McClellan",
+   "pred": "McClellan",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.6
+  },
+  {
+   "id": 749,
+   "question": "Which nation invaded Singapore during World War II?",
+   "gold": "Japan",
+   "pred": "Imperial Japanese Army",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.56
+  },
+  {
+   "id": 277,
+   "question": "When did Ghana achieve independence from the United Kingdom?",
+   "gold": "1957",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.92
+  },
+  {
+   "id": 119,
+   "question": "Which countries established colonies in Canada?",
+   "gold": "France and Britain.",
+   "pred": "Newfoundland, Thirteen Colonies",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.6
+  },
+  {
+   "id": 786,
+   "question": "Who was Roosevelt's presidential hero?",
+   "gold": "Lincoln was Roosevelt's presidential hero.",
+   "pred": "Lincoln",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 225,
+   "question": "Name an animal that is growing in number due to recent conservation efforts",
+   "gold": "Golden Eagle, Brown Bear, or Eurasian Lynx (Change imperative to interrogative)",
+   "pred": "Golden Eagle",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.46
+  },
+  {
+   "id": 380,
+   "question": "Was James Monroe President of the United States?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.42
+  },
+  {
+   "id": 174,
+   "question": "Is Egypt the most populated country in Africa?",
+   "gold": "no",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.47
+  },
+  {
+   "id": 837,
+   "question": "Why did Grant think that war was unjust?",
+   "gold": "He thought it was designed to gain land open to slavery.",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.37
+  },
+  {
+   "id": 436,
+   "question": "What is now part of Adams National Historical Park?",
+   "gold": "John Adams' birthplace",
+   "pred": "Braintree",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.34
+  },
+  {
+   "id": 865,
+   "question": "How much of the population is of white European descent?",
+   "gold": "88%",
+   "pred": "crypto_passage_1",
+   "found": true,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 877,
+   "question": "What was founded by the Spanish in the early 18th century as a military stronghold?",
+   "gold": "Montevideo",
+   "pred": "Montevideo",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 149,
+   "question": "Do all ducks \"quack\"?",
+   "gold": "No",
+   "pred": "Yes",
+   "found": true,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.4
+  },
+  {
+   "id": 714,
+   "question": "How many territories joined to form Romania?",
+   "gold": "2.",
+   "pred": "4",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 224,
+   "question": "What body of water lies to the south of Finland?",
+   "gold": "the Gulf of Finland",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 2.01
+  },
+  {
+   "id": 46,
+   "question": "Was Anders Celsius (November 27, 1701 April 25, 1744) a Swedish astronomer?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.35
+  },
+  {
+   "id": 587,
+   "question": "Why are sea otters nearly extinct?",
+   "gold": "They've been hunted for their fur",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.81
+  },
+  {
+   "id": 649,
+   "question": "What happened in a region not quite 2000 km south of the equator 35 mya?",
+   "gold": "At least one giant penguin.",
+   "pred": "an emperor penguin",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.43
+  },
+  {
+   "id": 547,
+   "question": "What happened in moravia , lower austria , silesia , and styria , though in all cases , these territories were held in fief under other more senior feudal lords?",
+   "gold": "The Liechtenstein Dynasty acquired vast swaths of land",
+   "pred": "The Liechtenstein dynasty acquired vast swathes of land",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.51
+  },
+  {
+   "id": 888,
+   "question": "Is it a constitutional democracy , where the president fulfills the roles of both head of state and head of government?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 696,
+   "question": "What bordered by Saudi?",
+   "gold": "Qatar",
+   "pred": "Saudi Arabia",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 883,
+   "question": "Is the main sport in Uruguay football ?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 27,
+   "question": "Who is most noted for his contributions to the theory of molarity and molecular weight?",
+   "gold": "Amedeo Avogadro",
+   "pred": "Lorenzo Romano Amedeo Carlo Avogadro",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.56
+  },
+  {
+   "id": 917,
+   "question": "What happened in 1917?",
+   "gold": "raised billions through Liberty loans, imposed an income tax, S08_set up the War Industries Board, promoted labor union growth, supervised agriculture and food production through the Lever Act, took over control of the railroads, and suppressed anti-war movements",
+   "pred": "Canada automatically entered the First World War in 1914 with Britain's declaration of war.",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 650,
+   "question": "What is the last word on the page?",
+   "gold": "Connecticut",
+   "pred": "Thomas Jefferson survives.",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.33
+  },
+  {
+   "id": 805,
+   "question": "Name four related articles for the article on turtles.",
+   "gold": "Triassic, Ernst Haeckel, Kunstformen der Natur, Animal",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.97
+  },
+  {
+   "id": 620,
+   "question": "Do penguins live almost exclusively in the Southern Hemisphere?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.38
+  },
+  {
+   "id": 809,
+   "question": "Do turtles lay eggs underwater?",
+   "gold": "No",
+   "pred": "No",
+   "found": true,
+   "correct": true,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.41
+  },
+  {
+   "id": 122,
+   "question": "Is Canada bilingual?",
+   "gold": "Yes.",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 787,
+   "question": "When did Roosevelt die?",
+   "gold": "On January 6, 1919, Roosevelt died in his sleep.",
+   "pred": "On January 6, 1919",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.35
+  },
+  {
+   "id": 813,
+   "question": "What do turtle eggs preared to eat consist mainly of?",
+   "gold": "Yolk",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.95
+  },
+  {
+   "id": 379,
+   "question": "What is Monroe Doctrine?",
+   "gold": "A doctrine declaring U.S. opposition to European interference in the Americas.",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.95
+  },
+  {
+   "id": 766,
+   "question": "Is it true that singapore has several long - standing disputes with malaysia?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.36
+  },
+  {
+   "id": 37,
+   "question": "Did the scientific community not reserve great attention to his theory ?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 733,
+   "question": "Is romania -LRB- , -RRB- a country in southeastern europe?",
+   "gold": "Yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.36
+  },
+  {
+   "id": 22,
+   "question": "When was the first photgraph of lincoln taken?",
+   "gold": "1846",
+   "pred": "1846",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.29
+  },
+  {
+   "id": 199,
+   "question": "What did Aristotle say about elephants?",
+   "gold": "the beast which pasS08_seth all others in wit and mind",
+   "pred": "",
+   "found": false,
+   "correct": false,
+   "verified": false,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 1.92
+  },
+  {
+   "id": 189,
+   "question": "Does snow fall in Egypt?",
+   "gold": "Yes.",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.31
+  },
+  {
+   "id": 126,
+   "question": "What is Canada's national unemployment rate?",
+   "gold": "While as of October 2007, Canada's national unemployment rate of 5.9% is its lowest in 33 years. Provincial unemployment rates vary from a low of 3.6% in Alberta to a high of 14.6% in Newfoundland and Labrador.",
+   "pred": "5.9%",
+   "found": true,
+   "correct": false,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 490,
+   "question": "What shape are a leopard's black roS08_settes in East Africa?",
+   "gold": "circular",
+   "pred": "circular",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.37
+  },
+  {
+   "id": 215,
+   "question": "Is an Asian elephant smaller than an African elephant?",
+   "gold": "yes",
+   "pred": "Yes",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.32
+  },
+  {
+   "id": 62,
+   "question": "How can beetle larvae be differentiated from other insect larvae?",
+   "gold": "their hardened, often darkened head, the presence of chewing mouthparts, and spiracles along the sides of the body",
+   "pred": "Beetle larvae can be differentiated from other insect larvae by their hardened, often darkened head, the presence of chewing mouthparts, and spiracles along the sides of the body.",
+   "found": true,
+   "correct": true,
+   "verified": true,
+   "attempts": 1,
+   "strategies": [
+    "hybrid"
+   ],
+   "seconds": 0.52
+  }
+ ],
+ "split": "test",
+ "keep_question": true
+}

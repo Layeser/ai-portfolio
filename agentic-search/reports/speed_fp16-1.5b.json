@@ -1,0 +1,12 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct",
+ "name": "fp16-1.5b",
+ "requests": 48,
+ "concurrency": 8,
+ "max_tokens": 128,
+ "tokens_per_second": 602.1,
+ "p50_latency_s": 1.34,
+ "p95_latency_s": 1.48,
+ "gpu_mib_used": 6424,
+ "weights_gib": 2.98
+}

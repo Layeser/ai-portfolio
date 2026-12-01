@@ -52,6 +52,9 @@ jobs:
           - project: multi-agent-reporting
             install: pip install -r requirements.txt
             test: pytest -q
+          - project: agentic-search   # tests use in-memory stores and a scripted model: no Docker, no GPU, no torch
+            install: pip install "langchain-core>=1.0,<2" "langgraph>=1.2,<2" "numpy>=1.26" pytest
+            test: pytest -q
           - project: langchain-tool-agents
             install: pip install -r requirements.txt
             test: pytest -q

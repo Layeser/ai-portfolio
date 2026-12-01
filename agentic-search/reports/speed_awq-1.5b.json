@@ -1,0 +1,12 @@
+{
+ "model": "Qwen/Qwen2.5-1.5B-Instruct-AWQ",
+ "name": "awq-1.5b",
+ "requests": 48,
+ "concurrency": 8,
+ "max_tokens": 128,
+ "tokens_per_second": 1133.1,
+ "p50_latency_s": 0.9,
+ "p95_latency_s": 0.92,
+ "gpu_mib_used": 6498,
+ "weights_gib": 1.1
+}
