@@ -83,7 +83,10 @@ def main() -> None:
 
     with gr.Blocks(title="Agentic search", css=CSS) as demo:
         gr.Markdown(f"## Agentic search\nA planner, a searcher, an answerer and a critic over 3,200 Wikipedia passages "
-                    f"(Elasticsearch, Qdrant, Pinecone). Model: `{llm.model_name}` served by vLLM.")
+                    f"(Elasticsearch, Qdrant, Pinecone). Model: `{llm.model_name}` served by vLLM.\n\n"
+                    "Answers come from the passages only: see the "
+                    "[corpus](https://huggingface.co/datasets/rag-datasets/rag-mini-wikipedia). A question it does not "
+                    "cover is answered *Not found in the corpus*, by design.")
         with gr.Row():
             q = gr.Textbox(EXAMPLES[0], label="Question", scale=4)
             backend = gr.Radio(["qdrant", "pinecone"], value="qdrant", label="Vector store", scale=1)
