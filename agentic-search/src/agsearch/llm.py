@@ -12,7 +12,11 @@ def vllm(model: str | None = None, url: str | None = None, temperature: float = 
 
     url = url or os.getenv("VLLM_URL", "http://localhost:8000/v1")
     if model is None:
-        model = httpx.get(f"{url}/models", timeout=10).json()["data"][0]["id"]
+        try:
+            model = httpx.get(f"{url}/models", timeout=10).json()["data"][0]["id"]
+        except httpx.HTTPError as exc:
+            raise SystemExit(f"vLLM is not ready at {url} ({type(exc).__name__}). Start it with `make llm` "
+                             "(it waits until the model is loaded, 1 to 2 minutes) or check `docker compose logs vllm`.")
     return ChatOpenAI(base_url=url, api_key="EMPTY", model=model, temperature=temperature, max_tokens=max_tokens,
                       timeout=120, max_retries=2)
 
