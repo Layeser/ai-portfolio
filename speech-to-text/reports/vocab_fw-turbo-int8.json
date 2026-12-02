@@ -1,0 +1,3174 @@
+{
+ "config": "fw-turbo-int8",
+ "clips": 80,
+ "terms": 20,
+ "term_recall": {
+  "fr": {
+   "none": 0.5208,
+   "hotwords": 0.875,
+   "prompt": 0.8542
+  },
+  "en": {
+   "none": 0.8125,
+   "hotwords": 0.9583,
+   "prompt": 0.9583
+  }
+ },
+ "wer_on_domain_sentences": {
+  "fr": {
+   "none": 0.1378,
+   "hotwords": 0.0449,
+   "prompt": 0.0481
+  },
+  "en": {
+   "none": 0.06,
+   "hotwords": 0.02,
+   "prompt": 0.02
+  }
+ },
+ "wer_general_speech_100": {
+  "fr": {
+   "none": 0.0614,
+   "hotwords": 0.0598
+  },
+  "en": {
+   "none": 0.0513,
+   "hotwords": 0.0517
+  }
+ },
+ "runs": [
+  {
+   "id": "fr-0-00",
+   "lang": "fr",
+   "text": "On déploie le service sur Kubernetes dès demain matin.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "none",
+   "hyp": "On déploie le service sur Kubernetes dès demain matin.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "fr-0-00",
+   "lang": "fr",
+   "text": "On déploie le service sur Kubernetes dès demain matin.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "hotwords",
+   "hyp": "On déploie le service sur Kubernetes dès demain matin.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "fr-0-00",
+   "lang": "fr",
+   "text": "On déploie le service sur Kubernetes dès demain matin.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "prompt",
+   "hyp": "On déploie le service sur Kubernetes dès demain matin.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "fr-0-01",
+   "lang": "fr",
+   "text": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "none",
+   "hyp": "L'agent est construit avec l'âme Graf et interroge Cudran.",
+   "found": []
+  },
+  {
+   "id": "fr-0-01",
+   "lang": "fr",
+   "text": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "hotwords",
+   "hyp": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "found": [
+    "LangGraph",
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "fr-0-01",
+   "lang": "fr",
+   "text": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "prompt",
+   "hyp": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "found": [
+    "LangGraph",
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "fr-0-02",
+   "lang": "fr",
+   "text": "Nous avons migré l'index vers Pinecone la semaine dernière.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "none",
+   "hyp": "Nous avons migré l'index vers Pincon la semaine dernière.",
+   "found": []
+  },
+  {
+   "id": "fr-0-02",
+   "lang": "fr",
+   "text": "Nous avons migré l'index vers Pinecone la semaine dernière.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "hotwords",
+   "hyp": "Nous avons migré l'index vers Pincon la semaine dernière.",
+   "found": []
+  },
+  {
+   "id": "fr-0-02",
+   "lang": "fr",
+   "text": "Nous avons migré l'index vers Pinecone la semaine dernière.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "prompt",
+   "hyp": "Nous avons migré l'index vers Pincon la semaine dernière.",
+   "found": []
+  },
+  {
+   "id": "fr-0-03",
+   "lang": "fr",
+   "text": "La recherche plein texte passe par Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "none",
+   "hyp": "La recherche plein texte passe par Elasticseach.",
+   "found": []
+  },
+  {
+   "id": "fr-0-03",
+   "lang": "fr",
+   "text": "La recherche plein texte passe par Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "hotwords",
+   "hyp": "La recherche plein texte passe par Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "fr-0-03",
+   "lang": "fr",
+   "text": "La recherche plein texte passe par Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "prompt",
+   "hyp": "La recherche plein texte passe par Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "fr-0-04",
+   "lang": "fr",
+   "text": "L'API est écrite avec FastAPI et les données sont dans PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "none",
+   "hyp": "L'API est écrite avec FastAPI et les données sont dans PostSQL.",
+   "found": [
+    "FastAPI"
+   ]
+  },
+  {
+   "id": "fr-0-04",
+   "lang": "fr",
+   "text": "L'API est écrite avec FastAPI et les données sont dans PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "hotwords",
+   "hyp": "L'API est écrite avec FastAPI et les données sont dans PostSQL.",
+   "found": [
+    "FastAPI"
+   ]
+  },
+  {
+   "id": "fr-0-04",
+   "lang": "fr",
+   "text": "L'API est écrite avec FastAPI et les données sont dans PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "prompt",
+   "hyp": "L'API est écrite avec FastAPI et les données sont dans PostSQL.",
+   "found": [
+    "FastAPI"
+   ]
+  },
+  {
+   "id": "fr-0-05",
+   "lang": "fr",
+   "text": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "none",
+   "hyp": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-0-05",
+   "lang": "fr",
+   "text": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-0-05",
+   "lang": "fr",
+   "text": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "prompt",
+   "hyp": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-0-06",
+   "lang": "fr",
+   "text": "Chaque entraînement est suivi dans MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "none",
+   "hyp": "Chaque entraînement est suivi dans Amelflow.",
+   "found": []
+  },
+  {
+   "id": "fr-0-06",
+   "lang": "fr",
+   "text": "Chaque entraînement est suivi dans MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Chaque entraînement est suivi dans MLflow.",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "fr-0-06",
+   "lang": "fr",
+   "text": "Chaque entraînement est suivi dans MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "prompt",
+   "hyp": "Chaque entraînement est suivi dans MLflow.",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "fr-0-07",
+   "lang": "fr",
+   "text": "Le pipeline de nuit tourne sur Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "none",
+   "hyp": "Le pipeline de nuit tourne sur Airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "fr-0-07",
+   "lang": "fr",
+   "text": "Le pipeline de nuit tourne sur Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le pipeline de nuit tourne sur Airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "fr-0-07",
+   "lang": "fr",
+   "text": "Le pipeline de nuit tourne sur Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "prompt",
+   "hyp": "Le pipeline de nuit tourne sur Airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "fr-0-08",
+   "lang": "fr",
+   "text": "Les tables de ventes sont dans Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "none",
+   "hyp": "Les tables de vente sont dans Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "fr-0-08",
+   "lang": "fr",
+   "text": "Les tables de ventes sont dans Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "hotwords",
+   "hyp": "Les tables de vente sont dans Databricks",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "fr-0-08",
+   "lang": "fr",
+   "text": "Les tables de ventes sont dans Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "prompt",
+   "hyp": "Les tables de vente sont dans Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "fr-0-09",
+   "lang": "fr",
+   "text": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "none",
+   "hyp": "Le modèle est entraîné avec Pitorch sur le GPU.",
+   "found": []
+  },
+  {
+   "id": "fr-0-09",
+   "lang": "fr",
+   "text": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "fr-0-09",
+   "lang": "fr",
+   "text": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "prompt",
+   "hyp": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "fr-0-10",
+   "lang": "fr",
+   "text": "LightGBM reste le meilleur modèle pour la fraude.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "none",
+   "hyp": "L'ITGBEM reste le meilleur modèle pour la fraude.",
+   "found": []
+  },
+  {
+   "id": "fr-0-10",
+   "lang": "fr",
+   "text": "LightGBM reste le meilleur modèle pour la fraude.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "hotwords",
+   "hyp": "LightGBM reste le meilleur modèle pour la fraude.",
+   "found": [
+    "LightGBM"
+   ]
+  },
+  {
+   "id": "fr-0-10",
+   "lang": "fr",
+   "text": "LightGBM reste le meilleur modèle pour la fraude.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "prompt",
+   "hyp": "LightGBM reste le meilleur modèle pour la fraude.",
+   "found": [
+    "LightGBM"
+   ]
+  },
+  {
+   "id": "fr-0-11",
+   "lang": "fr",
+   "text": "On télécharge les poids depuis Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "none",
+   "hyp": "On télécharge les poids de Pyogine Face.",
+   "found": []
+  },
+  {
+   "id": "fr-0-11",
+   "lang": "fr",
+   "text": "On télécharge les poids depuis Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "hotwords",
+   "hyp": "On télécharge les poids depuis Hugging Face",
+   "found": [
+    "Hugging Face"
+   ]
+  },
+  {
+   "id": "fr-0-11",
+   "lang": "fr",
+   "text": "On télécharge les poids depuis Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "prompt",
+   "hyp": "On télécharge les poids depuis Hugging Face.",
+   "found": [
+    "Hugging Face"
+   ]
+  },
+  {
+   "id": "fr-0-12",
+   "lang": "fr",
+   "text": "Les transactions arrivent en temps réel par Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "none",
+   "hyp": "Les transactions arrivent en temps réel par Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-0-12",
+   "lang": "fr",
+   "text": "Les transactions arrivent en temps réel par Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "hotwords",
+   "hyp": "Les transactions arrivent en temps réel par Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-0-12",
+   "lang": "fr",
+   "text": "Les transactions arrivent en temps réel par Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "prompt",
+   "hyp": "Les transactions arrivent en temps réel par Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-0-13",
+   "lang": "fr",
+   "text": "L'infrastructure est décrite avec Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "none",
+   "hyp": "L'infrastructure est décrite avec Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "fr-0-13",
+   "lang": "fr",
+   "text": "L'infrastructure est décrite avec Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "hotwords",
+   "hyp": "L'infrastructure est décrite avec Terraform",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "fr-0-13",
+   "lang": "fr",
+   "text": "L'infrastructure est décrite avec Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "prompt",
+   "hyp": "L'infrastructure est décrite avec Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "fr-0-14",
+   "lang": "fr",
+   "text": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "none",
+   "hyp": "Les incidences sont créées automatiquement dans ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "fr-0-14",
+   "lang": "fr",
+   "text": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Les incidences sont créées automatiquement dans ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "fr-0-14",
+   "lang": "fr",
+   "text": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "prompt",
+   "hyp": "Les incidences sont créées automatiquement dans ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "fr-0-15",
+   "lang": "fr",
+   "text": "L'équipe finance veut les résultats dans Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "none",
+   "hyp": "L'équipe finance veut les résultats dans Snowflake.",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "fr-0-15",
+   "lang": "fr",
+   "text": "L'équipe finance veut les résultats dans Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "hotwords",
+   "hyp": "L'équipe finance veut les résultats dans Snowflake",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "fr-0-15",
+   "lang": "fr",
+   "text": "L'équipe finance veut les résultats dans Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "prompt",
+   "hyp": "L'équipe finance veut les résultats dans Snowflake.",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "fr-0-16",
+   "lang": "fr",
+   "text": "La banque héberge ses applications sur OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "none",
+   "hyp": "La banque héberge ses applications sur OpenShift.",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "fr-0-16",
+   "lang": "fr",
+   "text": "La banque héberge ses applications sur OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "hotwords",
+   "hyp": "La banque héberge ses applications sur OpenShift",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "fr-0-16",
+   "lang": "fr",
+   "text": "La banque héberge ses applications sur OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "prompt",
+   "hyp": "La banque héberge ses applications sur OpenShift.",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "fr-0-17",
+   "lang": "fr",
+   "text": "Le cache des sessions est dans Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "none",
+   "hyp": "Le cache des sessions aide en redit.",
+   "found": []
+  },
+  {
+   "id": "fr-0-17",
+   "lang": "fr",
+   "text": "Le cache des sessions est dans Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le cache des sessions est dans Redis",
+   "found": [
+    "Redis"
+   ]
+  },
+  {
+   "id": "fr-0-17",
+   "lang": "fr",
+   "text": "Le cache des sessions est dans Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "prompt",
+   "hyp": "Le cache des sessions est dans Redis.",
+   "found": [
+    "Redis"
+   ]
+  },
+  {
+   "id": "fr-0-18",
+   "lang": "fr",
+   "text": "Il faut brancher Kafka sur PostgreSQL avant vendredi.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "none",
+   "hyp": "Il faut brancher Kafka sur Postos que l'avant vendredi.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-0-18",
+   "lang": "fr",
+   "text": "Il faut brancher Kafka sur PostgreSQL avant vendredi.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "hotwords",
+   "hyp": "Il faut brancher Kafka sur PostgreSQL avant vendredi",
+   "found": [
+    "PostgreSQL",
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-0-18",
+   "lang": "fr",
+   "text": "Il faut brancher Kafka sur PostgreSQL avant vendredi.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "prompt",
+   "hyp": "Il faut brancher Kafka sur PostgreSQL avant vendredi.",
+   "found": [
+    "PostgreSQL",
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-0-19",
+   "lang": "fr",
+   "text": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "none",
+   "hyp": "Le cluster Kubernetes envoie symétrique à Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-0-19",
+   "lang": "fr",
+   "text": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le cluster Kubernetes envoie symétrique à Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-0-19",
+   "lang": "fr",
+   "text": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "prompt",
+   "hyp": "Le cluster Kubernetes envoie symétrique à Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-1-00",
+   "lang": "fr",
+   "text": "On déploie le service sur Kubernetes dès demain matin.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "none",
+   "hyp": "On déploie le service sur Kubernetes dès demain matin.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "fr-1-00",
+   "lang": "fr",
+   "text": "On déploie le service sur Kubernetes dès demain matin.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "hotwords",
+   "hyp": "On déploie le service sur Kubernetes dès demain matin.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "fr-1-00",
+   "lang": "fr",
+   "text": "On déploie le service sur Kubernetes dès demain matin.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "prompt",
+   "hyp": "On déploie le service sur Kubernetes dès demain matin.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "fr-1-01",
+   "lang": "fr",
+   "text": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "none",
+   "hyp": "L'agent est construit avec lampe Graff et interroge Goudran.",
+   "found": []
+  },
+  {
+   "id": "fr-1-01",
+   "lang": "fr",
+   "text": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "hotwords",
+   "hyp": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "found": [
+    "LangGraph",
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "fr-1-01",
+   "lang": "fr",
+   "text": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "prompt",
+   "hyp": "L'agent est construit avec LangGraph et interroge Qdrant.",
+   "found": [
+    "LangGraph",
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "fr-1-02",
+   "lang": "fr",
+   "text": "Nous avons migré l'index vers Pinecone la semaine dernière.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "none",
+   "hyp": "Nous avons migré l'index vers Pincon la semaine dernière.",
+   "found": []
+  },
+  {
+   "id": "fr-1-02",
+   "lang": "fr",
+   "text": "Nous avons migré l'index vers Pinecone la semaine dernière.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "hotwords",
+   "hyp": "Nous avons migré l'index vers Pincon la semaine dernière.",
+   "found": []
+  },
+  {
+   "id": "fr-1-02",
+   "lang": "fr",
+   "text": "Nous avons migré l'index vers Pinecone la semaine dernière.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "prompt",
+   "hyp": "Nous avons migré l'index vers Pincon la semaine dernière.",
+   "found": []
+  },
+  {
+   "id": "fr-1-03",
+   "lang": "fr",
+   "text": "La recherche plein texte passe par Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "none",
+   "hyp": "La recherche plein texte passe par Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "fr-1-03",
+   "lang": "fr",
+   "text": "La recherche plein texte passe par Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "hotwords",
+   "hyp": "La recherche plein texte passe par Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "fr-1-03",
+   "lang": "fr",
+   "text": "La recherche plein texte passe par Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "prompt",
+   "hyp": "La recherche plein texte passe par Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "fr-1-04",
+   "lang": "fr",
+   "text": "L'API est écrite avec FastAPI et les données sont dans PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "none",
+   "hyp": "L'API est écrit avec face API et les données sont dans Posture SQL.",
+   "found": []
+  },
+  {
+   "id": "fr-1-04",
+   "lang": "fr",
+   "text": "L'API est écrite avec FastAPI et les données sont dans PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "hotwords",
+   "hyp": "L'API est écrit avec FaceAPI et les données sont dans PostgreSQL",
+   "found": [
+    "PostgreSQL"
+   ]
+  },
+  {
+   "id": "fr-1-04",
+   "lang": "fr",
+   "text": "L'API est écrite avec FastAPI et les données sont dans PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "prompt",
+   "hyp": "L'API est écrit avec FaceAPI et les données sont dans PostureSQL.",
+   "found": []
+  },
+  {
+   "id": "fr-1-05",
+   "lang": "fr",
+   "text": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "none",
+   "hyp": "Le tableau de Borg Raffana montre une hausse de la latence.",
+   "found": []
+  },
+  {
+   "id": "fr-1-05",
+   "lang": "fr",
+   "text": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-1-05",
+   "lang": "fr",
+   "text": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "prompt",
+   "hyp": "Le tableau de bord Grafana montre une hausse de la latence.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-1-06",
+   "lang": "fr",
+   "text": "Chaque entraînement est suivi dans MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "none",
+   "hyp": "Chaque entraînement est suivi dans MLflow.",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "fr-1-06",
+   "lang": "fr",
+   "text": "Chaque entraînement est suivi dans MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Chaque entraînement est suivi dans MLflow",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "fr-1-06",
+   "lang": "fr",
+   "text": "Chaque entraînement est suivi dans MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "prompt",
+   "hyp": "Chaque entraînement est suivi dans MLflow.",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "fr-1-07",
+   "lang": "fr",
+   "text": "Le pipeline de nuit tourne sur Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "none",
+   "hyp": "Le pipeline de nuit tourne sur E-Flow.",
+   "found": []
+  },
+  {
+   "id": "fr-1-07",
+   "lang": "fr",
+   "text": "Le pipeline de nuit tourne sur Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le pipeline de nuit tourne sur Airflow",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "fr-1-07",
+   "lang": "fr",
+   "text": "Le pipeline de nuit tourne sur Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "prompt",
+   "hyp": "Le pipeline de nuit tourne sur Airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "fr-1-08",
+   "lang": "fr",
+   "text": "Les tables de ventes sont dans Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "none",
+   "hyp": "Les tables de vente sont dans Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "fr-1-08",
+   "lang": "fr",
+   "text": "Les tables de ventes sont dans Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "hotwords",
+   "hyp": "Les tables de vente sont dans Databricks",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "fr-1-08",
+   "lang": "fr",
+   "text": "Les tables de ventes sont dans Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "prompt",
+   "hyp": "Les tables de vente sont dans Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "fr-1-09",
+   "lang": "fr",
+   "text": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "none",
+   "hyp": "Le modèle est entraîné avec Pytorch sur le GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "fr-1-09",
+   "lang": "fr",
+   "text": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le modèle est entraîné avec PyTorch sur le GPU",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "fr-1-09",
+   "lang": "fr",
+   "text": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "prompt",
+   "hyp": "Le modèle est entraîné avec PyTorch sur le GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "fr-1-10",
+   "lang": "fr",
+   "text": "LightGBM reste le meilleur modèle pour la fraude.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "none",
+   "hyp": "L'IGBM reste le meilleur modèle pour la fraude.",
+   "found": []
+  },
+  {
+   "id": "fr-1-10",
+   "lang": "fr",
+   "text": "LightGBM reste le meilleur modèle pour la fraude.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "hotwords",
+   "hyp": "LightGBM reste le meilleur modèle pour la fraude.",
+   "found": [
+    "LightGBM"
+   ]
+  },
+  {
+   "id": "fr-1-10",
+   "lang": "fr",
+   "text": "LightGBM reste le meilleur modèle pour la fraude.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "prompt",
+   "hyp": "LightGBM reste le meilleur modèle pour la fraude.",
+   "found": [
+    "LightGBM"
+   ]
+  },
+  {
+   "id": "fr-1-11",
+   "lang": "fr",
+   "text": "On télécharge les poids depuis Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "none",
+   "hyp": "On télécharge les poids depuis Hélène Fass.",
+   "found": []
+  },
+  {
+   "id": "fr-1-11",
+   "lang": "fr",
+   "text": "On télécharge les poids depuis Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "hotwords",
+   "hyp": "On télécharge les poids depuis Hélène Face",
+   "found": []
+  },
+  {
+   "id": "fr-1-11",
+   "lang": "fr",
+   "text": "On télécharge les poids depuis Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "prompt",
+   "hyp": "On télécharge les poids depuis Hélène Face.",
+   "found": []
+  },
+  {
+   "id": "fr-1-12",
+   "lang": "fr",
+   "text": "Les transactions arrivent en temps réel par Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "none",
+   "hyp": "Les transactions arrivent en temps réel par Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-1-12",
+   "lang": "fr",
+   "text": "Les transactions arrivent en temps réel par Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "hotwords",
+   "hyp": "Les transactions arrivent en temps réel par Kafka",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-1-12",
+   "lang": "fr",
+   "text": "Les transactions arrivent en temps réel par Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "prompt",
+   "hyp": "Les transactions arrivent en temps réel par Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-1-13",
+   "lang": "fr",
+   "text": "L'infrastructure est décrite avec Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "none",
+   "hyp": "L'infrastructure est décrite avec Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "fr-1-13",
+   "lang": "fr",
+   "text": "L'infrastructure est décrite avec Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "hotwords",
+   "hyp": "L'infrastructure est décrite avec Terraform",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "fr-1-13",
+   "lang": "fr",
+   "text": "L'infrastructure est décrite avec Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "prompt",
+   "hyp": "L'infrastructure est décrite avec Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "fr-1-14",
+   "lang": "fr",
+   "text": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "none",
+   "hyp": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "fr-1-14",
+   "lang": "fr",
+   "text": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "fr-1-14",
+   "lang": "fr",
+   "text": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "prompt",
+   "hyp": "Les incidents sont créés automatiquement dans ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "fr-1-15",
+   "lang": "fr",
+   "text": "L'équipe finance veut les résultats dans Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "none",
+   "hyp": "L'équipe finance veut les résultats dans Snowflake.",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "fr-1-15",
+   "lang": "fr",
+   "text": "L'équipe finance veut les résultats dans Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "hotwords",
+   "hyp": "L'équipe finance veut les résultats dans Snowflake",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "fr-1-15",
+   "lang": "fr",
+   "text": "L'équipe finance veut les résultats dans Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "prompt",
+   "hyp": "L'équipe finance veut les résultats dans Snowflake.",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "fr-1-16",
+   "lang": "fr",
+   "text": "La banque héberge ses applications sur OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "none",
+   "hyp": "La banque héberge ses applications sur ReposShift.",
+   "found": []
+  },
+  {
+   "id": "fr-1-16",
+   "lang": "fr",
+   "text": "La banque héberge ses applications sur OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "hotwords",
+   "hyp": "La banque héberge ses applications sur OpenShift.",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "fr-1-16",
+   "lang": "fr",
+   "text": "La banque héberge ses applications sur OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "prompt",
+   "hyp": "La banque héberge ses applications sur OpenShift.",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "fr-1-17",
+   "lang": "fr",
+   "text": "Le cache des sessions est dans Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "none",
+   "hyp": "Le cache des sessions est d'enrodit.",
+   "found": []
+  },
+  {
+   "id": "fr-1-17",
+   "lang": "fr",
+   "text": "Le cache des sessions est dans Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le cache des sessions est d'enredi",
+   "found": []
+  },
+  {
+   "id": "fr-1-17",
+   "lang": "fr",
+   "text": "Le cache des sessions est dans Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "prompt",
+   "hyp": "Le cache des sessions est d'enredi.",
+   "found": []
+  },
+  {
+   "id": "fr-1-18",
+   "lang": "fr",
+   "text": "Il faut brancher Kafka sur PostgreSQL avant vendredi.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "none",
+   "hyp": "Il faut brancher Kafka sur PostreSQL avant vendredi.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-1-18",
+   "lang": "fr",
+   "text": "Il faut brancher Kafka sur PostgreSQL avant vendredi.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "hotwords",
+   "hyp": "Il faut brancher Kafka sur PostgreSQL avant vendredi",
+   "found": [
+    "PostgreSQL",
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-1-18",
+   "lang": "fr",
+   "text": "Il faut brancher Kafka sur PostgreSQL avant vendredi.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "prompt",
+   "hyp": "Il faut brancher Kafka sur PostgreSQL avant vendredi.",
+   "found": [
+    "PostgreSQL",
+    "Kafka"
+   ]
+  },
+  {
+   "id": "fr-1-19",
+   "lang": "fr",
+   "text": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "none",
+   "hyp": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-1-19",
+   "lang": "fr",
+   "text": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "hotwords",
+   "hyp": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "fr-1-19",
+   "lang": "fr",
+   "text": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "prompt",
+   "hyp": "Le cluster Kubernetes envoie ses métriques à Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-0-00",
+   "lang": "en",
+   "text": "We deploy the service on Kubernetes tomorrow morning.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "none",
+   "hyp": "We deploy the service on Kubernetes tomorrow morning.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "en-0-00",
+   "lang": "en",
+   "text": "We deploy the service on Kubernetes tomorrow morning.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "hotwords",
+   "hyp": "We deploy the service on Kubernetes tomorrow morning",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "en-0-00",
+   "lang": "en",
+   "text": "We deploy the service on Kubernetes tomorrow morning.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "prompt",
+   "hyp": "We deploy the service on Kubernetes tomorrow morning.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "en-0-01",
+   "lang": "en",
+   "text": "The agent is built with LangGraph and queries Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "none",
+   "hyp": "The agent is built with lang graph and queries queued rent.",
+   "found": []
+  },
+  {
+   "id": "en-0-01",
+   "lang": "en",
+   "text": "The agent is built with LangGraph and queries Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "hotwords",
+   "hyp": "The agent is built with LangGraph and queries Qdrant",
+   "found": [
+    "LangGraph",
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "en-0-01",
+   "lang": "en",
+   "text": "The agent is built with LangGraph and queries Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "prompt",
+   "hyp": "The agent is built with LangGraph and queries Qdrant.",
+   "found": [
+    "LangGraph",
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "en-0-02",
+   "lang": "en",
+   "text": "We moved the index to Pinecone last week.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "none",
+   "hyp": "We moved the index to Pinecone last week.",
+   "found": [
+    "Pinecone"
+   ]
+  },
+  {
+   "id": "en-0-02",
+   "lang": "en",
+   "text": "We moved the index to Pinecone last week.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "hotwords",
+   "hyp": "We moved the index to Pinecone last week",
+   "found": [
+    "Pinecone"
+   ]
+  },
+  {
+   "id": "en-0-02",
+   "lang": "en",
+   "text": "We moved the index to Pinecone last week.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "prompt",
+   "hyp": "We moved the index to Pinecone last week.",
+   "found": [
+    "Pinecone"
+   ]
+  },
+  {
+   "id": "en-0-03",
+   "lang": "en",
+   "text": "Full text search goes through Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "none",
+   "hyp": "Full text search goes through Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "en-0-03",
+   "lang": "en",
+   "text": "Full text search goes through Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "hotwords",
+   "hyp": "Full-text search goes through Elasticsearch",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "en-0-03",
+   "lang": "en",
+   "text": "Full text search goes through Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "prompt",
+   "hyp": "Full-text search goes through Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "en-0-04",
+   "lang": "en",
+   "text": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "none",
+   "hyp": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "found": [
+    "FastAPI",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "id": "en-0-04",
+   "lang": "en",
+   "text": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "hotwords",
+   "hyp": "The API is written with FastAPI and the data lives in PostgreSQL",
+   "found": [
+    "FastAPI",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "id": "en-0-04",
+   "lang": "en",
+   "text": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "prompt",
+   "hyp": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "found": [
+    "FastAPI",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "id": "en-0-05",
+   "lang": "en",
+   "text": "The Grafana dashboard shows a latency increase.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "none",
+   "hyp": "The Grafana dashboard shows a latency increase.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-0-05",
+   "lang": "en",
+   "text": "The Grafana dashboard shows a latency increase.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "hotwords",
+   "hyp": "The Grafana dashboard shows a latency increase",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-0-05",
+   "lang": "en",
+   "text": "The Grafana dashboard shows a latency increase.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "prompt",
+   "hyp": "The Grafana dashboard shows a latency increase.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-0-06",
+   "lang": "en",
+   "text": "Every training run is tracked in MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "none",
+   "hyp": "Every training run is tracked in MLflow.",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "en-0-06",
+   "lang": "en",
+   "text": "Every training run is tracked in MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Every training run is tracked in MLflow",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "en-0-06",
+   "lang": "en",
+   "text": "Every training run is tracked in MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "prompt",
+   "hyp": "Every training run is tracked in MLflow.",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "en-0-07",
+   "lang": "en",
+   "text": "The nightly pipeline runs on Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "none",
+   "hyp": "The nightly pipeline runs on airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "en-0-07",
+   "lang": "en",
+   "text": "The nightly pipeline runs on Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "hotwords",
+   "hyp": "The nightly pipeline runs on Airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "en-0-07",
+   "lang": "en",
+   "text": "The nightly pipeline runs on Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "prompt",
+   "hyp": "The nightly pipeline runs on Airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "en-0-08",
+   "lang": "en",
+   "text": "The sales tables are in Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "none",
+   "hyp": "The sales tables are in Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "en-0-08",
+   "lang": "en",
+   "text": "The sales tables are in Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "hotwords",
+   "hyp": "The sales tables are in Databricks",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "en-0-08",
+   "lang": "en",
+   "text": "The sales tables are in Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "prompt",
+   "hyp": "The sales tables are in Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "en-0-09",
+   "lang": "en",
+   "text": "The model is trained with PyTorch on the GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "none",
+   "hyp": "The model is trained with PyTorch on the GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "en-0-09",
+   "lang": "en",
+   "text": "The model is trained with PyTorch on the GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "hotwords",
+   "hyp": "The model is trained with PyTorch on the GPU",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "en-0-09",
+   "lang": "en",
+   "text": "The model is trained with PyTorch on the GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "prompt",
+   "hyp": "The model is trained with PyTorch on the GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "en-0-10",
+   "lang": "en",
+   "text": "LightGBM is still the best model for fraud.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "none",
+   "hyp": "Light GBM is still the best model for fraud.",
+   "found": []
+  },
+  {
+   "id": "en-0-10",
+   "lang": "en",
+   "text": "LightGBM is still the best model for fraud.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "hotwords",
+   "hyp": "LightGBM is still the best model for fraud.",
+   "found": [
+    "LightGBM"
+   ]
+  },
+  {
+   "id": "en-0-10",
+   "lang": "en",
+   "text": "LightGBM is still the best model for fraud.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "prompt",
+   "hyp": "LightGBM is still the best model for fraud.",
+   "found": [
+    "LightGBM"
+   ]
+  },
+  {
+   "id": "en-0-11",
+   "lang": "en",
+   "text": "We download the weights from Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "none",
+   "hyp": "We download the weights from Hugging Face.",
+   "found": [
+    "Hugging Face"
+   ]
+  },
+  {
+   "id": "en-0-11",
+   "lang": "en",
+   "text": "We download the weights from Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "hotwords",
+   "hyp": "We download the weights from Hugging Face",
+   "found": [
+    "Hugging Face"
+   ]
+  },
+  {
+   "id": "en-0-11",
+   "lang": "en",
+   "text": "We download the weights from Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "prompt",
+   "hyp": "We download the weights from Hugging Face.",
+   "found": [
+    "Hugging Face"
+   ]
+  },
+  {
+   "id": "en-0-12",
+   "lang": "en",
+   "text": "Transactions arrive in real time through Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "none",
+   "hyp": "Transactions arrive in real-time through Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-0-12",
+   "lang": "en",
+   "text": "Transactions arrive in real time through Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "hotwords",
+   "hyp": "Transactions arrive in real-time through Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-0-12",
+   "lang": "en",
+   "text": "Transactions arrive in real time through Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "prompt",
+   "hyp": "Transactions arrive in real time through Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-0-13",
+   "lang": "en",
+   "text": "The infrastructure is described with Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "none",
+   "hyp": "The infrastructure is described with Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "en-0-13",
+   "lang": "en",
+   "text": "The infrastructure is described with Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "hotwords",
+   "hyp": "The infrastructure is described with Terraform",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "en-0-13",
+   "lang": "en",
+   "text": "The infrastructure is described with Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "prompt",
+   "hyp": "The infrastructure is described with Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "en-0-14",
+   "lang": "en",
+   "text": "Incidents are created automatically in ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "none",
+   "hyp": "Incidents are created automatically in ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "en-0-14",
+   "lang": "en",
+   "text": "Incidents are created automatically in ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Incidents are created automatically in ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "en-0-14",
+   "lang": "en",
+   "text": "Incidents are created automatically in ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "prompt",
+   "hyp": "Incidents are created automatically in ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "en-0-15",
+   "lang": "en",
+   "text": "The finance team wants the results in Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "none",
+   "hyp": "The finance team wants the results in Snowflake.",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "en-0-15",
+   "lang": "en",
+   "text": "The finance team wants the results in Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "hotwords",
+   "hyp": "The finance team wants the results in Snowflake",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "en-0-15",
+   "lang": "en",
+   "text": "The finance team wants the results in Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "prompt",
+   "hyp": "The finance team wants the results in Snowflake.",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "en-0-16",
+   "lang": "en",
+   "text": "The bank hosts its applications on OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "none",
+   "hyp": "The bank hosts its applications on OpenShift.",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "en-0-16",
+   "lang": "en",
+   "text": "The bank hosts its applications on OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "hotwords",
+   "hyp": "The bank hosts its applications on OpenShift",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "en-0-16",
+   "lang": "en",
+   "text": "The bank hosts its applications on OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "prompt",
+   "hyp": "The bank hosts its applications on OpenShift.",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "en-0-17",
+   "lang": "en",
+   "text": "The session cache is in Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "none",
+   "hyp": "The session cache is in Redis.",
+   "found": [
+    "Redis"
+   ]
+  },
+  {
+   "id": "en-0-17",
+   "lang": "en",
+   "text": "The session cache is in Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "hotwords",
+   "hyp": "The session cache is in Redis",
+   "found": [
+    "Redis"
+   ]
+  },
+  {
+   "id": "en-0-17",
+   "lang": "en",
+   "text": "The session cache is in Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "prompt",
+   "hyp": "The session cache is in Redis.",
+   "found": [
+    "Redis"
+   ]
+  },
+  {
+   "id": "en-0-18",
+   "lang": "en",
+   "text": "We need to connect Kafka to PostgreSQL before Friday.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "none",
+   "hyp": "We need to connect Kafka to PostgreSQL before Friday.",
+   "found": [
+    "PostgreSQL",
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-0-18",
+   "lang": "en",
+   "text": "We need to connect Kafka to PostgreSQL before Friday.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "hotwords",
+   "hyp": "We need to connect Kafka to PostgreSQL before Friday",
+   "found": [
+    "PostgreSQL",
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-0-18",
+   "lang": "en",
+   "text": "We need to connect Kafka to PostgreSQL before Friday.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "prompt",
+   "hyp": "We need to connect Kafka to PostgreSQL before Friday.",
+   "found": [
+    "PostgreSQL",
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-0-19",
+   "lang": "en",
+   "text": "The Kubernetes cluster sends its metrics to Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "none",
+   "hyp": "The Kubernetes cluster sends its metrics to Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-0-19",
+   "lang": "en",
+   "text": "The Kubernetes cluster sends its metrics to Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "hotwords",
+   "hyp": "The Kubernetes cluster sends its metrics to Grafana",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-0-19",
+   "lang": "en",
+   "text": "The Kubernetes cluster sends its metrics to Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "prompt",
+   "hyp": "The Kubernetes cluster sends its metrics to Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-1-00",
+   "lang": "en",
+   "text": "We deploy the service on Kubernetes tomorrow morning.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "none",
+   "hyp": "We deploy the service on Kubernetes tomorrow morning.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "en-1-00",
+   "lang": "en",
+   "text": "We deploy the service on Kubernetes tomorrow morning.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "hotwords",
+   "hyp": "We deploy the service on Kubernetes tomorrow morning.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "en-1-00",
+   "lang": "en",
+   "text": "We deploy the service on Kubernetes tomorrow morning.",
+   "terms": [
+    "Kubernetes"
+   ],
+   "mode": "prompt",
+   "hyp": "We deploy the service on Kubernetes tomorrow morning.",
+   "found": [
+    "Kubernetes"
+   ]
+  },
+  {
+   "id": "en-1-01",
+   "lang": "en",
+   "text": "The agent is built with LangGraph and queries Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "none",
+   "hyp": "The agent is built with lang graph and queries qdrant.",
+   "found": [
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "en-1-01",
+   "lang": "en",
+   "text": "The agent is built with LangGraph and queries Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "hotwords",
+   "hyp": "The agent is built with LangGraph and Query's Qdrant.",
+   "found": [
+    "LangGraph",
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "en-1-01",
+   "lang": "en",
+   "text": "The agent is built with LangGraph and queries Qdrant.",
+   "terms": [
+    "LangGraph",
+    "Qdrant"
+   ],
+   "mode": "prompt",
+   "hyp": "The agent is built with LangGraph and Query's Qdrant.",
+   "found": [
+    "LangGraph",
+    "Qdrant"
+   ]
+  },
+  {
+   "id": "en-1-02",
+   "lang": "en",
+   "text": "We moved the index to Pinecone last week.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "none",
+   "hyp": "We moved the index to pinecone last week.",
+   "found": [
+    "Pinecone"
+   ]
+  },
+  {
+   "id": "en-1-02",
+   "lang": "en",
+   "text": "We moved the index to Pinecone last week.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "hotwords",
+   "hyp": "We moved the index to Pinecone last week.",
+   "found": [
+    "Pinecone"
+   ]
+  },
+  {
+   "id": "en-1-02",
+   "lang": "en",
+   "text": "We moved the index to Pinecone last week.",
+   "terms": [
+    "Pinecone"
+   ],
+   "mode": "prompt",
+   "hyp": "We moved the index to Pinecone last week.",
+   "found": [
+    "Pinecone"
+   ]
+  },
+  {
+   "id": "en-1-03",
+   "lang": "en",
+   "text": "Full text search goes through Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "none",
+   "hyp": "Full text search goes through Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "en-1-03",
+   "lang": "en",
+   "text": "Full text search goes through Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "hotwords",
+   "hyp": "Full text search goes through Elasticsearch",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "en-1-03",
+   "lang": "en",
+   "text": "Full text search goes through Elasticsearch.",
+   "terms": [
+    "Elasticsearch"
+   ],
+   "mode": "prompt",
+   "hyp": "Full-text search goes through Elasticsearch.",
+   "found": [
+    "Elasticsearch"
+   ]
+  },
+  {
+   "id": "en-1-04",
+   "lang": "en",
+   "text": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "none",
+   "hyp": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "found": [
+    "FastAPI",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "id": "en-1-04",
+   "lang": "en",
+   "text": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "hotwords",
+   "hyp": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "found": [
+    "FastAPI",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "id": "en-1-04",
+   "lang": "en",
+   "text": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "terms": [
+    "FastAPI",
+    "PostgreSQL"
+   ],
+   "mode": "prompt",
+   "hyp": "The API is written with FastAPI and the data lives in PostgreSQL.",
+   "found": [
+    "FastAPI",
+    "PostgreSQL"
+   ]
+  },
+  {
+   "id": "en-1-05",
+   "lang": "en",
+   "text": "The Grafana dashboard shows a latency increase.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "none",
+   "hyp": "The Grafana dashboard shows a latency increase.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-1-05",
+   "lang": "en",
+   "text": "The Grafana dashboard shows a latency increase.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "hotwords",
+   "hyp": "The Grafana dashboard shows a latency increase",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-1-05",
+   "lang": "en",
+   "text": "The Grafana dashboard shows a latency increase.",
+   "terms": [
+    "Grafana"
+   ],
+   "mode": "prompt",
+   "hyp": "The Grafana dashboard shows a latency increase.",
+   "found": [
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-1-06",
+   "lang": "en",
+   "text": "Every training run is tracked in MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "none",
+   "hyp": "Every training run is tracked in ML flow.",
+   "found": []
+  },
+  {
+   "id": "en-1-06",
+   "lang": "en",
+   "text": "Every training run is tracked in MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Every training run is tracked in MLflow.",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "en-1-06",
+   "lang": "en",
+   "text": "Every training run is tracked in MLflow.",
+   "terms": [
+    "MLflow"
+   ],
+   "mode": "prompt",
+   "hyp": "Every training run is tracked in MLflow.",
+   "found": [
+    "MLflow"
+   ]
+  },
+  {
+   "id": "en-1-07",
+   "lang": "en",
+   "text": "The nightly pipeline runs on Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "none",
+   "hyp": "The nightly pipeline runs on airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "en-1-07",
+   "lang": "en",
+   "text": "The nightly pipeline runs on Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "hotwords",
+   "hyp": "The nightly pipeline runs on Airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "en-1-07",
+   "lang": "en",
+   "text": "The nightly pipeline runs on Airflow.",
+   "terms": [
+    "Airflow"
+   ],
+   "mode": "prompt",
+   "hyp": "The nightly pipeline runs on Airflow.",
+   "found": [
+    "Airflow"
+   ]
+  },
+  {
+   "id": "en-1-08",
+   "lang": "en",
+   "text": "The sales tables are in Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "none",
+   "hyp": "The sales tables are in Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "en-1-08",
+   "lang": "en",
+   "text": "The sales tables are in Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "hotwords",
+   "hyp": "The sales tables are in Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "en-1-08",
+   "lang": "en",
+   "text": "The sales tables are in Databricks.",
+   "terms": [
+    "Databricks"
+   ],
+   "mode": "prompt",
+   "hyp": "The sales tables are in Databricks.",
+   "found": [
+    "Databricks"
+   ]
+  },
+  {
+   "id": "en-1-09",
+   "lang": "en",
+   "text": "The model is trained with PyTorch on the GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "none",
+   "hyp": "The model is trained with PyTorch on the GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "en-1-09",
+   "lang": "en",
+   "text": "The model is trained with PyTorch on the GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "hotwords",
+   "hyp": "The model is trained with PyTorch on the GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "en-1-09",
+   "lang": "en",
+   "text": "The model is trained with PyTorch on the GPU.",
+   "terms": [
+    "PyTorch"
+   ],
+   "mode": "prompt",
+   "hyp": "The model is trained with PyTorch on the GPU.",
+   "found": [
+    "PyTorch"
+   ]
+  },
+  {
+   "id": "en-1-10",
+   "lang": "en",
+   "text": "LightGBM is still the best model for fraud.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "none",
+   "hyp": "Light GBM is still the best model for fraud.",
+   "found": []
+  },
+  {
+   "id": "en-1-10",
+   "lang": "en",
+   "text": "LightGBM is still the best model for fraud.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "hotwords",
+   "hyp": "LightGBM is still the best model for FRA.",
+   "found": [
+    "LightGBM"
+   ]
+  },
+  {
+   "id": "en-1-10",
+   "lang": "en",
+   "text": "LightGBM is still the best model for fraud.",
+   "terms": [
+    "LightGBM"
+   ],
+   "mode": "prompt",
+   "hyp": "LightGBM is still the best model for fraud.",
+   "found": [
+    "LightGBM"
+   ]
+  },
+  {
+   "id": "en-1-11",
+   "lang": "en",
+   "text": "We download the weights from Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "none",
+   "hyp": "We download the weights from Hugging Face.",
+   "found": [
+    "Hugging Face"
+   ]
+  },
+  {
+   "id": "en-1-11",
+   "lang": "en",
+   "text": "We download the weights from Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "hotwords",
+   "hyp": "We download the weights from Hugging Face",
+   "found": [
+    "Hugging Face"
+   ]
+  },
+  {
+   "id": "en-1-11",
+   "lang": "en",
+   "text": "We download the weights from Hugging Face.",
+   "terms": [
+    "Hugging Face"
+   ],
+   "mode": "prompt",
+   "hyp": "We download the weights from Hugging Face.",
+   "found": [
+    "Hugging Face"
+   ]
+  },
+  {
+   "id": "en-1-12",
+   "lang": "en",
+   "text": "Transactions arrive in real time through Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "none",
+   "hyp": "Transactions arrive in real-time through Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-1-12",
+   "lang": "en",
+   "text": "Transactions arrive in real time through Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "hotwords",
+   "hyp": "Transactions arrive in real time through Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-1-12",
+   "lang": "en",
+   "text": "Transactions arrive in real time through Kafka.",
+   "terms": [
+    "Kafka"
+   ],
+   "mode": "prompt",
+   "hyp": "Transactions arrive in real time through Kafka.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-1-13",
+   "lang": "en",
+   "text": "The infrastructure is described with Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "none",
+   "hyp": "The infrastructure is described with Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "en-1-13",
+   "lang": "en",
+   "text": "The infrastructure is described with Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "hotwords",
+   "hyp": "The infrastructure is described with Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "en-1-13",
+   "lang": "en",
+   "text": "The infrastructure is described with Terraform.",
+   "terms": [
+    "Terraform"
+   ],
+   "mode": "prompt",
+   "hyp": "The infrastructure is described with Terraform.",
+   "found": [
+    "Terraform"
+   ]
+  },
+  {
+   "id": "en-1-14",
+   "lang": "en",
+   "text": "Incidents are created automatically in ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "none",
+   "hyp": "Incidents are created automatically in service now.",
+   "found": []
+  },
+  {
+   "id": "en-1-14",
+   "lang": "en",
+   "text": "Incidents are created automatically in ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "hotwords",
+   "hyp": "Incidents are created automatically in ServiceNow.",
+   "found": [
+    "ServiceNow"
+   ]
+  },
+  {
+   "id": "en-1-14",
+   "lang": "en",
+   "text": "Incidents are created automatically in ServiceNow.",
+   "terms": [
+    "ServiceNow"
+   ],
+   "mode": "prompt",
+   "hyp": "Incidents are created automatically in service now.",
+   "found": []
+  },
+  {
+   "id": "en-1-15",
+   "lang": "en",
+   "text": "The finance team wants the results in Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "none",
+   "hyp": "The finance team wants the results in Snowflake.",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "en-1-15",
+   "lang": "en",
+   "text": "The finance team wants the results in Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "hotwords",
+   "hyp": "The finance team wants the results in Snowflake",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "en-1-15",
+   "lang": "en",
+   "text": "The finance team wants the results in Snowflake.",
+   "terms": [
+    "Snowflake"
+   ],
+   "mode": "prompt",
+   "hyp": "The finance team wants the results in Snowflake.",
+   "found": [
+    "Snowflake"
+   ]
+  },
+  {
+   "id": "en-1-16",
+   "lang": "en",
+   "text": "The bank hosts its applications on OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "none",
+   "hyp": "The bank hosts its applications on OpenShift.",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "en-1-16",
+   "lang": "en",
+   "text": "The bank hosts its applications on OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "hotwords",
+   "hyp": "The bank hosts its applications on OpenShift",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "en-1-16",
+   "lang": "en",
+   "text": "The bank hosts its applications on OpenShift.",
+   "terms": [
+    "OpenShift"
+   ],
+   "mode": "prompt",
+   "hyp": "The bank hosts its applications on OpenShift.",
+   "found": [
+    "OpenShift"
+   ]
+  },
+  {
+   "id": "en-1-17",
+   "lang": "en",
+   "text": "The session cache is in Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "none",
+   "hyp": "The session cache is in release.",
+   "found": []
+  },
+  {
+   "id": "en-1-17",
+   "lang": "en",
+   "text": "The session cache is in Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "hotwords",
+   "hyp": "The session cache is in release",
+   "found": []
+  },
+  {
+   "id": "en-1-17",
+   "lang": "en",
+   "text": "The session cache is in Redis.",
+   "terms": [
+    "Redis"
+   ],
+   "mode": "prompt",
+   "hyp": "The session cache is in Redis.",
+   "found": [
+    "Redis"
+   ]
+  },
+  {
+   "id": "en-1-18",
+   "lang": "en",
+   "text": "We need to connect Kafka to PostgreSQL before Friday.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "none",
+   "hyp": "We need to connect Kafka to post your SQL before Friday.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-1-18",
+   "lang": "en",
+   "text": "We need to connect Kafka to PostgreSQL before Friday.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "hotwords",
+   "hyp": "We need to connect Kafka to post your SQL before Friday.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-1-18",
+   "lang": "en",
+   "text": "We need to connect Kafka to PostgreSQL before Friday.",
+   "terms": [
+    "PostgreSQL",
+    "Kafka"
+   ],
+   "mode": "prompt",
+   "hyp": "We need to connect Kafka to post your SQL before Friday.",
+   "found": [
+    "Kafka"
+   ]
+  },
+  {
+   "id": "en-1-19",
+   "lang": "en",
+   "text": "The Kubernetes cluster sends its metrics to Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "none",
+   "hyp": "The Kubernetes cluster sends its metrics to Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-1-19",
+   "lang": "en",
+   "text": "The Kubernetes cluster sends its metrics to Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "hotwords",
+   "hyp": "The Kubernetes cluster sends its metrics to Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  },
+  {
+   "id": "en-1-19",
+   "lang": "en",
+   "text": "The Kubernetes cluster sends its metrics to Grafana.",
+   "terms": [
+    "Kubernetes",
+    "Grafana"
+   ],
+   "mode": "prompt",
+   "hyp": "The Kubernetes cluster sends its metrics to Grafana.",
+   "found": [
+    "Kubernetes",
+    "Grafana"
+   ]
+  }
+ ]
+}
