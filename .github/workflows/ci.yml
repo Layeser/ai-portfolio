@@ -55,6 +55,12 @@ jobs:
           - project: agentic-search   # tests use in-memory stores and a scripted model: no Docker, no GPU, no torch
             install: pip install "langchain-core>=1.0,<2" "langgraph>=1.2,<2" "numpy>=1.26" pytest
             test: pytest -q
+          - project: speech-to-text   # scoring, noise mixing and the API with a fake engine: no model, no GPU
+            install: pip install jiwer numpy soundfile av fastapi httpx python-multipart pytest
+            test: pytest -q
+          - project: voice-agent      # the graph and the server with a scripted LLM and fake speech models
+            install: pip install "langchain-core>=1.0,<2" "langgraph>=1.2,<2" jiwer numpy soundfile av fastapi httpx python-multipart pytest
+            test: pytest -q
           - project: langchain-tool-agents
             install: pip install -r requirements.txt
             test: pytest -q

@@ -2,7 +2,7 @@
 
 I build AI systems that run in production, and I prove they work with numbers.
 
-16 projects, from data to deployed API. Results are measured on data the models never saw and compared with a
+18 projects, from data to deployed API. Results are measured on data the models never saw and compared with a
 baseline, and the limits are written down. Over 200 tests run in CI and the trained weights are published: nothing has
 to be taken on trust.
 
@@ -31,7 +31,7 @@ explicit refusal when the documents do not contain the answer.
 * **98.3 %** answer accuracy and **100 %** correct citations on a 66-question gold set (incl. paraphrases); **0 %** false refusals and **8/8** unanswerable questions refused
 * Every design choice decided by ablation: BM25 alone collapses on paraphrases (hit@1 0.36), `bge-m3` dense reaches 0.93, and the reranker's small gain is reported honestly
 * Guardrails: Prompt Guard 2 + patterns (each missed attacks the other caught), LLM-judge faithfulness (caught a subtle hallucination)
-* * Answers streamed token by token; API and chat UI started together with Docker Compose
+* Answers streamed token by token; API and chat UI started together with Docker Compose
 * `bge-m3` `bge-reranker-v2-m3` `Chroma` `BM25` `Groq` `FastAPI` `Gradio` `Docker` · 20 tests
 
 ### [Agents from scratch — an LLM assistant for a company, without a framework](./agents-from-scratch/)
@@ -65,6 +65,13 @@ rooms, leave requests) **only after the employee approves**. Every block of an a
 | [ml-from-scratch](./ml-from-scratch/) | Classical ML, VAE, ResNet, an EN→FR Transformer, a BPE tokenizer and image captioning implemented from the maths, **verified against scikit-learn** | 62 tests, matches sklearn; captioning BLEU-4 23.1 on Flickr8k |
 
 The from-scratch projects ship one-page explainers anchored in their code and measured figures: [ml-from-scratch](./ml-from-scratch/docs/README.md) (14 models), [YOLOv1](./yolo-from-scratch/docs/yolov1.md), [two-stage detectors](./two-stage-detectors/docs/two_stage.md).
+
+## Speech & voice
+
+| Project | What it shows |
+|---|---|
+| [voice-agent](./voice-agent/) | Press the microphone, speak **French or English**: Whisper large-v3-turbo transcribes and identifies the language, a **LangGraph** agent acts on tasks, calendar, reminders and e-mails, Piper answers out loud; deleting or sending waits for a human confirmation (LangGraph interrupt). Live trace UI. **90 %** of 40 spoken commands leave the workspace in the right state (92.5 % from exact text), 8 % WER, language identified 100 %; **1.4 s** median from end of speech to spoken answer |
+| [speech-to-text](./speech-to-text/) | Which Whisper, on which runtime, for French and English (FLEURS, 600 sentences): tiny → turbo, faster-whisper vs transformers vs Groq API, fp16 / int8, GPU / CPU, with bootstrap intervals. **turbo int8: 6.2 % WER fr, 4.9 % en, 22× real time, 1.3 GB**; babble noise, language ID, and hotwords lifting product-name recognition from **52 % to 88 %** in French; transcription API |
 
 ## LLM & agents
 
