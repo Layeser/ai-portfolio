@@ -1,0 +1,149 @@
+{
+ "llm": "openai/gpt-oss-20b",
+ "asr": "turbo",
+ "turns": 12,
+ "pause_s": 10.0,
+ "median": {
+  "audio_s": 3.205,
+  "asr_ms": 720.0,
+  "agent_ms": 501.5,
+  "llm_ms": 494.0,
+  "tts_ms": 123.5,
+  "total_ms": 1358.5,
+  "llm_calls": 2.0
+ },
+ "runs": [
+  {
+   "id": "fr-01",
+   "audio_s": 4.31,
+   "asr_ms": 701,
+   "llm_ms": 553,
+   "llm_calls": 2,
+   "agent_ms": 563,
+   "tts_ms": 180,
+   "total_ms": 1444,
+   "ok": true
+  },
+  {
+   "id": "fr-03",
+   "audio_s": 2.89,
+   "asr_ms": 669,
+   "llm_ms": 247,
+   "llm_calls": 2,
+   "agent_ms": 254,
+   "tts_ms": 111,
+   "total_ms": 1034,
+   "ok": true
+  },
+  {
+   "id": "fr-05",
+   "audio_s": 1.22,
+   "asr_ms": 611,
+   "llm_ms": 645,
+   "llm_calls": 2,
+   "agent_ms": 654,
+   "tts_ms": 160,
+   "total_ms": 1425,
+   "ok": true
+  },
+  {
+   "id": "fr-09",
+   "audio_s": 4.24,
+   "asr_ms": 834,
+   "llm_ms": 351,
+   "llm_calls": 2,
+   "agent_ms": 357,
+   "tts_ms": 83,
+   "total_ms": 1274,
+   "ok": true
+  },
+  {
+   "id": "fr-11",
+   "audio_s": 1.31,
+   "asr_ms": 615,
+   "llm_ms": 253,
+   "llm_calls": 2,
+   "agent_ms": 259,
+   "tts_ms": 274,
+   "total_ms": 1148,
+   "ok": true
+  },
+  {
+   "id": "fr-13",
+   "audio_s": 3.75,
+   "asr_ms": 720,
+   "llm_ms": 258,
+   "llm_calls": 2,
+   "agent_ms": 266,
+   "tts_ms": 113,
+   "total_ms": 1099,
+   "ok": true
+  },
+  {
+   "id": "fr-15",
+   "audio_s": 2.58,
+   "asr_ms": 739,
+   "llm_ms": 1511,
+   "llm_calls": 2,
+   "agent_ms": 1518,
+   "tts_ms": 117,
+   "total_ms": 2374,
+   "ok": true
+  },
+  {
+   "id": "fr-17",
+   "audio_s": 3.4,
+   "asr_ms": 699,
+   "llm_ms": 475,
+   "llm_calls": 2,
+   "agent_ms": 482,
+   "tts_ms": 130,
+   "total_ms": 1311,
+   "ok": false
+  },
+  {
+   "id": "en-01",
+   "audio_s": 4.49,
+   "asr_ms": 744,
+   "llm_ms": 513,
+   "llm_calls": 2,
+   "agent_ms": 521,
+   "tts_ms": 238,
+   "total_ms": 1503,
+   "ok": true
+  },
+  {
+   "id": "en-03",
+   "audio_s": 3.01,
+   "asr_ms": 725,
+   "llm_ms": 539,
+   "llm_calls": 2,
+   "agent_ms": 546,
+   "tts_ms": 135,
+   "total_ms": 1406,
+   "ok": true
+  },
+  {
+   "id": "en-05",
+   "audio_s": 1.49,
+   "asr_ms": 759,
+   "llm_ms": 298,
+   "llm_calls": 2,
+   "agent_ms": 308,
+   "tts_ms": 108,
+   "total_ms": 1175,
+   "ok": true
+  },
+  {
+   "id": "en-09",
+   "audio_s": 3.83,
+   "asr_ms": 720,
+   "llm_ms": 704,
+   "llm_calls": 2,
+   "agent_ms": 711,
+   "tts_ms": 46,
+   "total_ms": 1477,
+   "ok": true
+  }
+ ]
+}

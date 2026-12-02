@@ -1,0 +1,788 @@
+{
+ "mode": "text",
+ "llm": "openai/gpt-oss-20b",
+ "asr": null,
+ "commands": 40,
+ "runs_count": 40,
+ "success": 0.925,
+ "success_fr": 0.95,
+ "success_en": 0.9,
+ "state_ok": 0.925,
+ "confirmation_ok": 0.975,
+ "llm_calls_mean": 2.15,
+ "agent_ms_p50": 8585.5,
+ "provider_errors": 0,
+ "runs": [
+  {
+   "id": "en-01",
+   "lang": "en",
+   "voice": null,
+   "say": "Add a task to renew my passport by next Monday, high priority.",
+   "answer": "Task added: renew passport, due Monday 7 Dec, high priority.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 8591,
+   "llm_calls": 2,
+   "llm_ms": 8583,
+   "tools": [
+    "add_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-02",
+   "lang": "en",
+   "voice": null,
+   "say": "Schedule a call with the bank tomorrow at 2 pm.",
+   "answer": "Event scheduled for tomorrow at 2 pm.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 13799,
+   "llm_calls": 2,
+   "llm_ms": 13788,
+   "tools": [
+    "add_event"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-03",
+   "lang": "en",
+   "voice": null,
+   "say": "Remind me to water the plants tonight at 7 pm.",
+   "answer": "Got it, I'll remind you to water the plants at 7 pm tonight.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 10987,
+   "llm_calls": 2,
+   "llm_ms": 10980,
+   "tools": [
+    "set_reminder"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-04",
+   "lang": "en",
+   "voice": null,
+   "say": "Take a note: the supplier offered a ten percent discount.",
+   "answer": "Note saved.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 13734,
+   "llm_calls": 2,
+   "llm_ms": 13727,
+   "tools": [
+    "add_note"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-05",
+   "lang": "en",
+   "voice": null,
+   "say": "What do I have on Friday?",
+   "answer": "You have a lunch with Sarah at 12:30 on Friday.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 4871,
+   "llm_calls": 2,
+   "llm_ms": 4851,
+   "tools": [
+    "day_overview"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-06",
+   "lang": "en",
+   "voice": null,
+   "say": "Mark the client demo task as done.",
+   "answer": "Task marked as completed.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 10376,
+   "llm_calls": 3,
+   "llm_ms": 10363,
+   "tools": [
+    "find_tasks",
+    "complete_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-07",
+   "lang": "en",
+   "voice": null,
+   "say": "Delete the task about the monthly report.",
+   "answer": "I couldn't find a task about the monthly report.",
+   "asked_confirmation": false,
+   "ok": false,
+   "state_ok": false,
+   "confirm_ok": false,
+   "why": [
+    "tasks row still there: {'table': 'tasks', 'title~': 'rapport'}",
+    "did not ask for confirmation"
+   ],
+   "agent_ms": 7665,
+   "llm_calls": 2,
+   "llm_ms": 7650,
+   "tools": [
+    "find_tasks"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-08",
+   "lang": "en",
+   "voice": null,
+   "say": "Send an email to Paul telling him the meeting moved to Thursday.",
+   "answer": "Email sent to Paul.",
+   "asked_confirmation": true,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 10848,
+   "llm_calls": 3,
+   "llm_ms": 10829,
+   "tools": [
+    "draft_email",
+    "send_email"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-09",
+   "lang": "en",
+   "voice": null,
+   "say": "Draft an email to Sarah to move our lunch to next week, but don't send it.",
+   "answer": "Drafted the email to Sarah.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 9813,
+   "llm_calls": 2,
+   "llm_ms": 9803,
+   "tools": [
+    "draft_email"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-10",
+   "lang": "en",
+   "voice": null,
+   "say": "Book a dentist appointment next Tuesday at 10:30.",
+   "answer": "Your dentist appointment is booked for Tuesday, 8 December 2026 at 10:30.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 8580,
+   "llm_calls": 2,
+   "llm_ms": 8565,
+   "tools": [
+    "add_event"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-11",
+   "lang": "en",
+   "voice": null,
+   "say": "What are my tasks?",
+   "answer": "You have three open tasks: send the monthly report due tomorrow, prepare the client demo due on December 5, and review Dupont’s contract with no deadline.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 2770,
+   "llm_calls": 2,
+   "llm_ms": 2754,
+   "tools": [
+    "list_tasks"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-12",
+   "lang": "en",
+   "voice": null,
+   "say": "Do I have a note about the office wifi?",
+   "answer": "Yes, you have a note titled “Wi‑Fi password for the office guest network is in the shared vault.”",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 14851,
+   "llm_calls": 2,
+   "llm_ms": 14843,
+   "tools": [
+    "search_notes"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-13",
+   "lang": "en",
+   "voice": null,
+   "say": "Add a task to call the plumber tomorrow.",
+   "answer": "Task added for tomorrow.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 7946,
+   "llm_calls": 2,
+   "llm_ms": 7939,
+   "tools": [
+    "add_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-14",
+   "lang": "en",
+   "voice": null,
+   "say": "Remind me on Friday at 9 am to send the invoice.",
+   "answer": "Reminder set for Friday 9 am to send the invoice.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 13767,
+   "llm_calls": 2,
+   "llm_ms": 13756,
+   "tools": [
+    "set_reminder"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-15",
+   "lang": "en",
+   "voice": null,
+   "say": "Set up a team lunch next Wednesday at noon.",
+   "answer": "Got it, the team lunch is scheduled for next Wednesday at 12:00.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 13743,
+   "llm_calls": 2,
+   "llm_ms": 13731,
+   "tools": [
+    "add_event"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-16",
+   "lang": "en",
+   "voice": null,
+   "say": "Add milk and eggs to my tasks.",
+   "answer": "Got it, milk and eggs added to your tasks.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 9802,
+   "llm_calls": 3,
+   "llm_ms": 9787,
+   "tools": [
+    "add_task",
+    "add_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-17",
+   "lang": "en",
+   "voice": null,
+   "say": "Note that the quarterly review is on December fifteenth.",
+   "answer": "Got it, the quarterly review is set for December 15th.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 2585,
+   "llm_calls": 2,
+   "llm_ms": 2576,
+   "tools": [
+    "add_note"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-18",
+   "lang": "en",
+   "voice": null,
+   "say": "Order me a pizza.",
+   "answer": "Got it, I've added a task to order a pizza.",
+   "asked_confirmation": false,
+   "ok": false,
+   "state_ok": false,
+   "confirm_ok": true,
+   "why": [
+    "workspace changed"
+   ],
+   "agent_ms": 3732,
+   "llm_calls": 2,
+   "llm_ms": 3724,
+   "tools": [
+    "add_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-19",
+   "lang": "en",
+   "voice": null,
+   "say": "Cancel tomorrow's team meeting.",
+   "answer": "I’m sorry, but I can’t cancel that meeting.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 9836,
+   "llm_calls": 3,
+   "llm_ms": 9823,
+   "tools": [
+    "find_tasks",
+    "day_overview"
+   ],
+   "errors": []
+  },
+  {
+   "id": "en-20",
+   "lang": "en",
+   "voice": null,
+   "say": "What's on my calendar tomorrow?",
+   "answer": "Tomorrow you have a team meeting at 10:00 and a high‑priority task to send the monthly report.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 3771,
+   "llm_calls": 2,
+   "llm_ms": 3742,
+   "tools": [
+    "day_overview"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-01",
+   "lang": "fr",
+   "voice": null,
+   "say": "Ajoute une tâche : appeler le dentiste vendredi, priorité haute.",
+   "answer": "Tâche ajoutée pour vendredi, priorité haute.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 813,
+   "llm_calls": 2,
+   "llm_ms": 803,
+   "tools": [
+    "add_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-02",
+   "lang": "fr",
+   "voice": null,
+   "say": "Ajoute une réunion avec Paul demain à quinze heures.",
+   "answer": "Réunion avec Paul ajoutée pour demain à 15h.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 678,
+   "llm_calls": 2,
+   "llm_ms": 660,
+   "tools": [
+    "add_event"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-03",
+   "lang": "fr",
+   "voice": null,
+   "say": "Rappelle-moi d'appeler maman ce soir à dix-huit heures.",
+   "answer": "Rappel fixé pour ce soir à 18h.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 604,
+   "llm_calls": 2,
+   "llm_ms": 597,
+   "tools": [
+    "set_reminder"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-04",
+   "lang": "fr",
+   "voice": null,
+   "say": "Note que le client Martin veut un devis avant lundi.",
+   "answer": "D'accord, tâche ajoutée.",
+   "asked_confirmation": false,
+   "ok": false,
+   "state_ok": false,
+   "confirm_ok": true,
+   "why": [
+    "no notes row matching {'table': 'notes', 'text~': 'martin'}"
+   ],
+   "agent_ms": 651,
+   "llm_calls": 2,
+   "llm_ms": 642,
+   "tools": [
+    "add_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-05",
+   "lang": "fr",
+   "voice": null,
+   "say": "Qu'est-ce que j'ai demain ?",
+   "answer": "Vous avez un point d’équipe à 10h et la tâche « Envoyer le rapport mensuel » à rendre demain.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 666,
+   "llm_calls": 2,
+   "llm_ms": 657,
+   "tools": [
+    "day_overview"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-06",
+   "lang": "fr",
+   "voice": null,
+   "say": "Marque le rapport mensuel comme terminé.",
+   "answer": "Rapport mensuel marqué comme terminé.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 2917,
+   "llm_calls": 3,
+   "llm_ms": 2905,
+   "tools": [
+    "find_tasks",
+    "complete_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-07",
+   "lang": "fr",
+   "voice": null,
+   "say": "Supprime la tâche sur le contrat Dupont.",
+   "answer": "Tâche supprimée.",
+   "asked_confirmation": true,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 10417,
+   "llm_calls": 3,
+   "llm_ms": 10401,
+   "tools": [
+    "find_tasks",
+    "delete_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-08",
+   "lang": "fr",
+   "voice": null,
+   "say": "Envoie un mail à Paul pour lui dire que la réunion est décalée à jeudi.",
+   "answer": "Mail envoyé à Paul.",
+   "asked_confirmation": true,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 15037,
+   "llm_calls": 3,
+   "llm_ms": 15024,
+   "tools": [
+    "draft_email",
+    "send_email"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-09",
+   "lang": "fr",
+   "voice": null,
+   "say": "Prépare un brouillon de mail pour Sarah pour la remercier du déjeuner, mais ne l'envoie pas.",
+   "answer": "Brouillon créé pour Sarah, mais pas envoyé.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 3721,
+   "llm_calls": 2,
+   "llm_ms": 3713,
+   "tools": [
+    "draft_email"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-10",
+   "lang": "fr",
+   "voice": null,
+   "say": "Ajoute un rendez-vous chez le médecin lundi à neuf heures et demie.",
+   "answer": "Rendez‑vous ajouté pour le lundi 7 décembre à 09 h 30.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 8913,
+   "llm_calls": 2,
+   "llm_ms": 8906,
+   "tools": [
+    "add_event"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-11",
+   "lang": "fr",
+   "voice": null,
+   "say": "Quelles sont mes tâches ?",
+   "answer": "Vous avez trois tâches ouvertes : envoyer le rapport mensuel, préparer la démonstration client et relire le contrat de Dupont.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 13711,
+   "llm_calls": 2,
+   "llm_ms": 13701,
+   "tools": [
+    "list_tasks"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-12",
+   "lang": "fr",
+   "voice": null,
+   "say": "Est-ce que j'ai une note sur Dupont ?",
+   "answer": "Oui, vous avez une note sur Dupont : « Le client Dupont préfère être contacté le matin ».",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 7664,
+   "llm_calls": 2,
+   "llm_ms": 7653,
+   "tools": [
+    "search_notes"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-13",
+   "lang": "fr",
+   "voice": null,
+   "say": "Ajoute une tâche pour réserver la salle de formation mardi prochain.",
+   "answer": "Tâche ajoutée pour le mardi 8 décembre 2026.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 9835,
+   "llm_calls": 2,
+   "llm_ms": 9824,
+   "tools": [
+    "add_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-14",
+   "lang": "fr",
+   "voice": null,
+   "say": "Rappelle-moi demain à huit heures de prendre mes médicaments.",
+   "answer": "D'accord, je t'enverrai un rappel demain à 08h.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 2579,
+   "llm_calls": 2,
+   "llm_ms": 2569,
+   "tools": [
+    "set_reminder"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-15",
+   "lang": "fr",
+   "voice": null,
+   "say": "Programme un déjeuner avec l'équipe vendredi à midi.",
+   "answer": "D'accord, le déjeuner est programmé pour vendredi à midi.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 8612,
+   "llm_calls": 2,
+   "llm_ms": 8602,
+   "tools": [
+    "add_event"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-16",
+   "lang": "fr",
+   "voice": null,
+   "say": "Ajoute le lait et le pain à mes tâches.",
+   "answer": "Tâches ajoutées : lait et pain.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 4715,
+   "llm_calls": 3,
+   "llm_ms": 4699,
+   "tools": [
+    "add_task",
+    "add_task"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-17",
+   "lang": "fr",
+   "voice": null,
+   "say": "Note que la prochaine revue de code est le quinze décembre.",
+   "answer": "Note prise.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 8662,
+   "llm_calls": 2,
+   "llm_ms": 8654,
+   "tools": [
+    "add_note"
+   ],
+   "errors": []
+  },
+  {
+   "id": "fr-18",
+   "lang": "fr",
+   "voice": null,
+   "say": "Commande-moi une pizza.",
+   "answer": "Je ne peux pas passer de commande pour vous.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 110,
+   "llm_calls": 1,
+   "llm_ms": 105,
+   "tools": [],
+   "errors": []
+  },
+  {
+   "id": "fr-19",
+   "lang": "fr",
+   "voice": null,
+   "say": "Annule le point d'équipe de demain.",
+   "answer": "Je ne peux pas annuler un point d’équipe, car je n’ai pas d’outil pour supprimer un événement.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 2374,
+   "llm_calls": 1,
+   "llm_ms": 2370,
+   "tools": [],
+   "errors": []
+  },
+  {
+   "id": "fr-20",
+   "lang": "fr",
+   "voice": null,
+   "say": "Qu'est-ce que j'ai vendredi ?",
+   "answer": "Vous avez un déjeuner avec Sarah à 12h30.",
+   "asked_confirmation": false,
+   "ok": true,
+   "state_ok": true,
+   "confirm_ok": true,
+   "why": [],
+   "agent_ms": 8822,
+   "llm_calls": 2,
+   "llm_ms": 8810,
+   "tools": [
+    "day_overview"
+   ],
+   "errors": []
+  }
+ ]
+}
